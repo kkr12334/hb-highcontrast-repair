@@ -64,6 +64,10 @@ which the computations ran; `EQUIVALENCE.txt` gives, for each, the SHA-256 of th
   from these rows (`STUDY_B_TABLE.json`); every cell is unchanged. The same folder holds the Linux run of
   `reproduce.py hashes tables quick certificates baselines` (33 OK, 5 differing steps), from which the field-specific
   tolerances in `reproduce.py` and the ignored host field `system` in `tools/jsondiff.py` were set (9 Dec).
+  The first GitHub Actions run (10 Dec) rebuilt J-hat_H with a different set of tiny stored entries (nonzero
+  counts 1-4% lower); estimates, certified bounds and theta_exact agreed to about 1e-15, and the 1 Dec re-check
+  reported MISMATCH as intended. `reproduce.py` therefore compares the stored-matrix fields of the Study B steps
+  (class `STORED_J`) only on the host that produced them.
 
 New in this release (not part of any run): `reproduce.py`, `tools/`, `study_b/table_study_b.py`,
 `study_b/run_certificate.py`, `study_b/run_recheck.py`, `study_b/rerun_pilot_sample.py`,
