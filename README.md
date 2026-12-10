@@ -190,3 +190,5 @@ Creative Commons Attribution 4.0 International (`LICENSE-DATA.md`).
 
 Please cite the paper and this release; `CITATION.cff` has the metadata, and the Zenodo record has the DOI of each
 version.
+
+v1.0.0: https://doi.org/10.5281/zenodo.25029493 (all versions: https://doi.org/10.5281/zenodo.25029492).

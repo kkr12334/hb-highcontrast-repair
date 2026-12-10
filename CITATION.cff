@@ -9,6 +9,14 @@ authors:
 license: MIT
 version: v1.0.0
 date-released: 2026-12-10
+doi: 10.5281/zenodo.25029493
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25029493
+    description: "Version v1.0.0 (Zenodo)"
+  - type: doi
+    value: 10.5281/zenodo.25029492
+    description: "All versions (Zenodo concept DOI)"
 repository-code: "https://github.com/kkr12334/hb-highcontrast-repair"
 abstract: >-
   Code, registered protocols and records for a study of hierarchical-basis splittings of piecewise-linear elements
