@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Output of reproduce.py (regenerated files are written here, never over the stored records)
+_reproduce/
+
+# Editors and operating systems
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# SPE10 data (not redistributed; spe10_benchmark/00_fetch_data.py downloads it)
+spe10_benchmark/data/
+
+# Preview image written by spe10_benchmark/05_figure.py (not released)
+spe10_benchmark/fig_spe10_preview.png

@@ -1,0 +1,13 @@
+shape                N   d n_f | #small HB #small Std | it HB it Std it Std C=1
+disc r=0.2           8   8   1 |         8          0 |   153     35         17
+disc r=0.2          16  16   1 |        16          0 |   272     39         18
+disc r=0.2          24  19   1 |        19          0 |   293     42         18
+inclined channel     8   8   0 |         8          0 |    80     31         18
+inclined channel    16  18   0 |        18          0 |   194     35         18
+inclined channel    24  20   0 |        20          0 |   190     34         18
+floating bar         8  10   1 |        10          0 |   203     34         17
+floating bar        16  14   1 |        14          0 |   262     39         18
+floating bar        24  16   1 |        16          0 |   232     38         18
+5 discs r=0.08       8  20   5 |        20          1 |   274     66         17
+5 discs r=0.08      16  29   5 |        29          0 |   326     51         18
+5 discs r=0.08      24  47   5 |        47          0 |   461     48         18

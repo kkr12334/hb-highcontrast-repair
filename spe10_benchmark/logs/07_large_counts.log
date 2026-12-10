@@ -1,0 +1,4 @@
+r=3 A {'nZ': 2322, 'n_f': 57, 'n_c': 57, 'd': 2322, 'n_type0': 0, 'dimX': 17585, 'dimY': 15263, 'n_fine_free': 114275, 'largest_block': 9988}
+r=3 B {'nZ': 2477, 'n_f': 56, 'n_c': 56, 'd': 2477, 'n_type0': 0, 'dimX': 17602, 'dimY': 15125, 'n_fine_free': 114275, 'largest_block': 9819}
+r=9 A {'nZ': 7536, 'n_f': 57, 'n_c': 57, 'd': 7536, 'n_type0': 0, 'dimX': 164819, 'dimY': 157283, 'n_fine_free': 1025603, 'largest_block': 83572}
+r=9 B {'nZ': 7943, 'n_f': 56, 'n_c': 56, 'd': 7943, 'n_type0': 0, 'dimX': 164614, 'dimY': 156671, 'n_fine_free': 1025603, 'largest_block': 82305}

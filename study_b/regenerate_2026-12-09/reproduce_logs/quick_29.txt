@@ -1,0 +1,19 @@
+/home/user/venv313/bin/python diag_f3.py
+
+{'N': 8, 'seed': 0, 'gamma2_1_JH': 0.8574334757441746, 'gamma2_1_Jinf': 0.8448415136439147, 'share_alo_on_lo_elems_touching_2plus_comps': 0.40692519229760993, 'frac_lo_elems_touching_2plus': 0.1550561797752809}
+{'N': 8, 'seed': 1, 'gamma2_1_JH': 0.8587515659141332, 'gamma2_1_Jinf': 0.8363846650987703, 'share_alo_on_lo_elems_touching_2plus_comps': 0.33139484093990135, 'frac_lo_elems_touching_2plus': 0.24018475750577367}
+{'N': 8, 'seed': 2, 'gamma2_1_JH': 0.8207207780787258, 'gamma2_1_Jinf': 0.7933265296702957, 'share_alo_on_lo_elems_touching_2plus_comps': 0.4175396992978286, 'frac_lo_elems_touching_2plus': 0.12742980561555076}
+{'N': 8, 'seed': 3, 'gamma2_1_JH': 0.7648680716862722, 'gamma2_1_Jinf': 0.751621954213417, 'share_alo_on_lo_elems_touching_2plus_comps': 0.8924802664789908, 'frac_lo_elems_touching_2plus': 0.17849462365591398}
+{'N': 8, 'seed': 4, 'gamma2_1_JH': 0.8027668813644477, 'gamma2_1_Jinf': 0.7792423906001784, 'share_alo_on_lo_elems_touching_2plus_comps': 0.6189122019117731, 'frac_lo_elems_touching_2plus': 0.16444444444444445}
+{'N': 16, 'seed': 0, 'gamma2_1_JH': 0.8889731652721995, 'gamma2_1_Jinf': 0.8843149174319118, 'share_alo_on_lo_elems_touching_2plus_comps': 0.5373453250408066, 'frac_lo_elems_touching_2plus': 0.19304152637485972}
+{'N': 16, 'seed': 1, 'gamma2_1_JH': 0.8592120006160292, 'gamma2_1_Jinf': 0.8543623639705499, 'share_alo_on_lo_elems_touching_2plus_comps': 0.7144051594643918, 'frac_lo_elems_touching_2plus': 0.17505592841163312}
+{'N': 16, 'seed': 2, 'gamma2_1_JH': 0.8707588214374651, 'gamma2_1_Jinf': 0.8542031997074861, 'share_alo_on_lo_elems_touching_2plus_comps': 0.17523194991178112, 'frac_lo_elems_touching_2plus': 0.1951354339414041}
+{'N': 16, 'seed': 3, 'gamma2_1_JH': 0.8748745523519357, 'gamma2_1_Jinf': 0.8679873213770375, 'share_alo_on_lo_elems_touching_2plus_comps': 0.43564420141272964, 'frac_lo_elems_touching_2plus': 0.19854586129753915}
+{'N': 16, 'seed': 4, 'gamma2_1_JH': 0.8328417798821759, 'gamma2_1_Jinf': 0.8151030420197176, 'share_alo_on_lo_elems_touching_2plus_comps': 0.702047234197531, 'frac_lo_elems_touching_2plus': 0.2156215621562156}
+{'N': 32, 'seed': 0, 'gamma2_1_JH': 0.8833255381766297, 'gamma2_1_Jinf': 0.8684376355643868, 'share_alo_on_lo_elems_touching_2plus_comps': 0.19566570878665435, 'frac_lo_elems_touching_2plus': 0.2125644240144867}
+{'N': 32, 'seed': 1, 'gamma2_1_JH': 0.8797609703648915, 'gamma2_1_Jinf': 0.8718820542300947, 'share_alo_on_lo_elems_touching_2plus_comps': 0.6680306104224535, 'frac_lo_elems_touching_2plus': 0.22881828316610925}
+{'N': 32, 'seed': 2, 'gamma2_1_JH': 0.8404788405805521, 'gamma2_1_Jinf': 0.8217077369111485, 'share_alo_on_lo_elems_touching_2plus_comps': 0.3682356508720766, 'frac_lo_elems_touching_2plus': 0.216107008499373}
+{'N': 32, 'seed': 3, 'gamma2_1_JH': 0.9120104490374449, 'gamma2_1_Jinf': 0.9023370286994702, 'share_alo_on_lo_elems_touching_2plus_comps': 0.23587238796627621, 'frac_lo_elems_touching_2plus': 0.221573533500139}
+{'N': 32, 'seed': 4, 'gamma2_1_JH': 0.8880064507199363, 'gamma2_1_Jinf': 0.8750148446537651, 'share_alo_on_lo_elems_touching_2plus_comps': 0.26417447336931676, 'frac_lo_elems_touching_2plus': 0.18770672546857772}
+
+[stderr]

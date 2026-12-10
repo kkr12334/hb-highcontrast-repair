@@ -1,0 +1,130 @@
+[
+ {
+  "case": "barriers|60165|3",
+  "mode": "confirmation",
+  "d": 147,
+  "gamma2_1_JH": 0.8459054191354132,
+  "gamma2_1_Jinf": 0.8215787301038915,
+  "gamma2_C_Jinf": {
+   "100": 0.27241213402309783,
+   "10000": 0.0042481528757398745,
+   "1e+08": 4.1973538666972843e-07
+  },
+  "alo_JH_v": 0.9895545503960169,
+  "alo_min_ext_v": 0.12238915491214492,
+  "share_alo_JH_on_elements_touching_2plus_components": 0.0,
+  "share_alo_min_on_same": 0.0,
+  "frac_elements_touching_2plus": 0.0,
+  "share_alo_JH_on_low_elements_all_vertices_high": 0.00012956373389232603,
+  "share_alo_min_on_same_allhi": 0.0005149526419939582,
+  "frac_low_energy_elements_all_vertices_high": 0.015439429928741092,
+  "top10_alo_JH_elements_ncomp": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "barriers|60165|2",
+  "mode": "confirmation",
+  "d": 68,
+  "gamma2_1_JH": 0.7119752350078141,
+  "gamma2_1_Jinf": 0.6315320277463846,
+  "gamma2_C_Jinf": {
+   "100": 0.2582665358152255,
+   "10000": 0.004802011788187843,
+   "1e+08": 4.714956554074945e-07
+  },
+  "alo_JH_v": 0.9944809130854405,
+  "alo_min_ext_v": 0.25139638701956407,
+  "share_alo_JH_on_elements_touching_2plus_components": 5.902644221018472e-06,
+  "share_alo_min_on_same": 2.1869741927571055e-06,
+  "frac_elements_touching_2plus": 0.0016163793103448276,
+  "share_alo_JH_on_low_elements_all_vertices_high": 0.005237712560416738,
+  "share_alo_min_on_same_allhi": 0.27041472564439606,
+  "frac_low_energy_elements_all_vertices_high": 0.1918568784700802,
+  "top10_alo_JH_elements_ncomp": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "case": "barriers|60165|1",
+  "mode": "confirmation",
+  "d": 9,
+  "gamma2_1_JH": 0.7153605361694986,
+  "gamma2_1_Jinf": 0.7136947754490655,
+  "gamma2_C_Jinf": {
+   "100": 0.2141023996299689,
+   "10000": 0.0031049874306309233,
+   "1e+08": 3.046925166616532e-07
+  },
+  "alo_JH_v": 0.9521716592580761,
+  "alo_min_ext_v": 0.18529923609338686,
+  "share_alo_JH_on_elements_touching_2plus_components": 0.35254435134021533,
+  "share_alo_min_on_same": 0.30681870350901996,
+  "frac_elements_touching_2plus": 0.02693965517241379,
+  "share_alo_JH_on_low_elements_all_vertices_high": 0.6178914262898155,
+  "share_alo_min_on_same_allhi": 0.560930287560109,
+  "frac_low_energy_elements_all_vertices_high": 0.6117136659436009,
+  "top10_alo_JH_elements_ncomp": [
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "case": "barriers|40037|2",
+  "mode": "development",
+  "d": 77,
+  "gamma2_1_JH": 0.8084528515542937,
+  "gamma2_1_Jinf": 0.7362039584493233,
+  "gamma2_C_Jinf": {
+   "100": 0.21759329036413366,
+   "10000": 0.0031465112971965636,
+   "1e+08": 3.1102895048373824e-07
+  },
+  "alo_JH_v": 0.999584578415072,
+  "alo_min_ext_v": 0.17407329806976937,
+  "share_alo_JH_on_elements_touching_2plus_components": 0.0,
+  "share_alo_min_on_same": 0.0,
+  "frac_elements_touching_2plus": 0.0,
+  "share_alo_JH_on_low_elements_all_vertices_high": 5.405462626553521e-05,
+  "share_alo_min_on_same_allhi": 0.27630822684095385,
+  "frac_low_energy_elements_all_vertices_high": 0.1884498480243161,
+  "top10_alo_JH_elements_ncomp": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ }
+]

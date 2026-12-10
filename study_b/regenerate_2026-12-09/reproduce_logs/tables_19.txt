@@ -1,0 +1,15 @@
+/home/user/venv313/bin/python compare_repro.py
+
+{
+ "repeat_N32_64_s0_C1e8.jsonl": {
+  "blas_threads": "1",
+  "n_compared": 72,
+  "n_identical": 69,
+  "max_abs_it_diff": 39
+ }
+}
+repeat_N32_64_s0_C1e8.jsonl {'N': 32, 'family': 'F1', 'seed': 0, 'C': 100000000.0, 'method': 'amg_sa', 'it_main': 796, 'it_repeat': 810, 'conv_main': True, 'conv_repeat': True, 'coarse_dim_main': None, 'coarse_dim_repeat': None}
+repeat_N32_64_s0_C1e8.jsonl {'N': 32, 'family': 'F3q08', 'seed': 0, 'C': 100000000.0, 'method': 'amg_sa', 'it_main': 885, 'it_repeat': 863, 'conv_main': True, 'conv_repeat': True, 'coarse_dim_main': None, 'coarse_dim_repeat': None}
+repeat_N32_64_s0_C1e8.jsonl {'N': 64, 'family': 'F3q08', 'seed': 0, 'C': 100000000.0, 'method': 'amg_sa', 'it_main': 1271, 'it_repeat': 1232, 'conv_main': True, 'conv_repeat': True, 'coarse_dim_main': None, 'coarse_dim_repeat': None}
+
+[stderr]

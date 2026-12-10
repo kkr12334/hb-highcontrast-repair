@@ -1,0 +1,80 @@
+channels|44001|1 JH@1=0.6448 mono=True 11s
+channels|44002|1 JH@1=0.6503 mono=True 11s
+channels|44005|1 JH@1=0.6973 mono=True 11s
+channels|44003|1 JH@1=0.6487 mono=True 12s
+channels|44000|1 JH@1=0.6233 mono=True 12s
+channels|44004|1 JH@1=0.6322 mono=True 12s
+channels|44007|1 JH@1=0.6171 mono=True 11s
+barriers|44000|1 JH@1=0.6003 mono=True 1s
+channels|44006|1 JH@1=0.6090 mono=True 12s
+barriers|44001|1 JH@1=0.7016 mono=True 1s
+barriers|44004|1 JH@1=0.6379 mono=True 1s
+barriers|44005|1 JH@1=0.6800 mono=True 1s
+barriers|44007|1 JH@1=0.6147 mono=True 1s
+barriers|44002|1 JH@1=0.6725 mono=True 1s
+barriers|44003|1 JH@1=0.6567 mono=True 1s
+barriers|44006|1 JH@1=0.7184 mono=True 1s
+barriers|40018|1 JH@1=0.7196 mono=True 1s
+barriers|40007|1 JH@1=0.6655 mono=True 1s
+barriers|40037|1 JH@1=0.7479 mono=True 1s
+barriers|40048|1 JH@1=0.7913 mono=True 1s
+channels|44000|2 JH@1=0.6423 mono=True 10s
+channels|44003|2 JH@1=0.7204 mono=True 10s
+channels|44002|2 JH@1=0.6965 mono=True 10s
+channels|44004|2 JH@1=0.6747 mono=True 10s
+channels|44001|2 JH@1=0.6947 mono=True 10s
+channels|44005|2 JH@1=0.6350 mono=True 10s
+channels|44007|2 JH@1=0.6177 mono=True 10s
+channels|44006|2 JH@1=0.6360 mono=True 11s
+barriers|44001|2 JH@1=0.7274 mono=True 10s
+barriers|44000|2 JH@1=0.6360 mono=True 11s
+barriers|44004|2 JH@1=0.6479 mono=True 10s
+barriers|44005|2 JH@1=0.6864 mono=True 10s
+barriers|44006|2 JH@1=0.7633 mono=True 11s
+barriers|44002|2 JH@1=0.6571 mono=True 11s
+barriers|44007|2 JH@1=0.7726 mono=True 10s
+barriers|44003|2 JH@1=0.6653 mono=True 12s
+barriers|40018|2 JH@1=0.7122 mono=True 10s
+barriers|40037|2 JH@1=0.8085 mono=True 13s
+barriers|40007|2 JH@1=0.7127 mono=True 14s
+barriers|40048|2 JH@1=0.6898 mono=True 14s
+channels|44003|3 JH@1=0.7134 mono=True 15s
+channels|44000|3 JH@1=0.7007 mono=True 22s
+channels|44002|3 JH@1=0.6556 mono=True 23s
+channels|44007|3 JH@1=0.7192 mono=True 13s
+channels|44004|3 JH@1=0.6684 mono=True 18s
+channels|44005|3 JH@1=0.7387 mono=True 18s
+channels|44001|3 JH@1=0.6507 mono=True 34s
+barriers|44001|3 JH@1=0.7241 mono=True 46s
+channels|44006|3 JH@1=0.6745 mono=True 58s
+barriers|44004|3 JH@1=0.7653 mono=True 45s
+barriers|44005|3 JH@1=0.7734 mono=True 49s
+barriers|44000|3 JH@1=0.7036 mono=True 68s
+barriers|44006|3 JH@1=0.7782 mono=True 63s
+barriers|44007|3 JH@1=0.6554 mono=True 31s
+channels|44000|4 MemoryError((26456754,), dtype('float64'))
+channels|44001|4 MemoryError((24276145,), dtype('float64'))
+channels|44003|4 MemoryError((13054181,), dtype('float64'))
+barriers|44002|3 JH@1=0.6902 mono=True 86s
+channels|44005|4 MemoryError((12825020,), dtype('int64'))
+channels|44006|4 MemoryError((37120500, 2), dtype('int64'))
+barriers|44003|3 JH@1=0.6828 mono=True 119s
+barriers|44000|4 RuntimeError('SUPERLU_MALLOC failed for buf in doubleCalloc()\n at line 706 in file ../scipy/sparse/linalg/_dsolve/SuperLU/SRC/dmemory.c\n')
+barriers|44001|4 MemoryError((20782224,), dtype('int32'))
+barriers|40018|3 JH@1=0.7834 mono=True 81s
+barriers|44003|4 MemoryError((12207, 4091), dtype('float64'))
+barriers|44002|4 MemoryError((17491840,), dtype('int64'))
+barriers|44004|4 MemoryError((5539, 1822), dtype('float64'))
+barriers|44005|4 MemoryError((14684082,), dtype('int64'))
+channels|44002|4 MemoryError((8127868,), dtype('float64'))
+barriers|40007|4 MemoryError((12154, 4003), dtype('float64'))
+barriers|44006|4 MemoryError((19174856,), dtype('int32'))
+barriers|40018|4 MemoryError((12611, 4175), dtype('float64'))
+barriers|40048|4 MemoryError((23803, 7837), dtype('float64'))
+barriers|40037|4 MemoryError((22238, 7300), dtype('float64'))
+barriers|44007|4 MemoryError((54054333,), dtype('float64'))
+barriers|40037|3 JH@1=0.7336 mono=True 276s
+barriers|40007|3 JH@1=0.7248 mono=True 324s
+barriers|40048|3 JH@1=0.7637 mono=True 367s
+channels|44007|4 JH@1=0.6072 mono=True 359s
+channels|44004|4 JH@1=0.6071 mono=True 458s

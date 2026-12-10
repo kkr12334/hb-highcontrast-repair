@@ -1,0 +1,11 @@
+/home/user/venv313/bin/python 03_figure.py
+
+written fig_seepage.pdf and fig_seepage_preview.png
+
+[stderr]
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp

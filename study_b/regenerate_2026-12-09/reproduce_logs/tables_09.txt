@@ -1,0 +1,17 @@
+/home/user/venv313/bin/python table_mesh.py
+
+family                      R     N = 8    N = 16    N = 32    N = 64
+separated inclusions      1-2     0.746     0.755     0.758     0.759
+anchored bands            1-2     0.611     0.605     0.610     0.616
+floating bands            1-2     0.797     0.691     0.670     0.651
+random, q = 0.08          2-5     0.803     0.867     0.884     0.900
+random, q = 0.12          2-5     0.846     0.853     0.899     0.900
+corridor                    3     0.799     0.801     0.801     0.801
+corridor                    5     0.889     0.887     0.892     0.893
+corridor                    9     0.941     0.948     0.949     0.949
+corridor                   13     0.959     0.966     0.967     0.968
+corridor                   17     0.959     0.974     0.977     0.977
+E1 (rise from N = 32 to 64 below 0.01, per R class): {'<=2': '0.0010 pass', '3-4': '0.0167 FAIL', '5-6': '0.0002 pass', '>=9': '0.0002 pass'}
+E2 (worst value at most 0.90 for R <= 4): worst 0.90022 (F3q08|N64|4), FAIL
+
+[stderr]

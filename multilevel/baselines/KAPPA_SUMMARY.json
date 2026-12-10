@@ -1,0 +1,392 @@
+{
+ "N32|as2_p1|C1": {
+  "kappa_est_max": 5.0379195617513695,
+  "worst": "F1 s0"
+ },
+ "N32|as2_p1|C100": {
+  "kappa_est_max": 19.05344492790855,
+  "worst": "F3q08 s1"
+ },
+ "N32|as2_p1|C10000": {
+  "kappa_est_max": 971.7112285827034,
+  "worst": "F3q08 s1"
+ },
+ "N32|as2_p1|C1e+06": {
+  "kappa_est_max": 94830.0227500154,
+  "worst": "F3q08 s1"
+ },
+ "N32|as2_p1|C1e+08": {
+  "kappa_est_max": 9480521.773799302,
+  "worst": "F3q08 s1"
+ },
+ "N32|geneo_tau0.1|C1": {
+  "kappa_est_max": 17.014665523097293,
+  "worst": "F1 s0",
+  "coarse_dim_max": 12,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 1
+ },
+ "N32|geneo_tau0.1|C100": {
+  "kappa_est_max": 53.02626522016548,
+  "worst": "F2channel s0",
+  "coarse_dim_max": 50,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 5
+ },
+ "N32|geneo_tau0.1|C10000": {
+  "kappa_est_max": 55.3755626568644,
+  "worst": "F2channel s0",
+  "coarse_dim_max": 235,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 23
+ },
+ "N32|geneo_tau0.1|C1e+06": {
+  "kappa_est_max": 55.40046581232371,
+  "worst": "F2channel s0",
+  "coarse_dim_max": 235,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 23
+ },
+ "N32|geneo_tau0.1|C1e+08": {
+  "kappa_est_max": 55.400714993861975,
+  "worst": "F2channel s0",
+  "coarse_dim_max": 235,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 23
+ },
+ "N32|geneo_tau0.3|C1": {
+  "kappa_est_max": 8.152891000875535,
+  "worst": "F1 s0",
+  "coarse_dim_max": 32,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 3
+ },
+ "N32|geneo_tau0.3|C100": {
+  "kappa_est_max": 11.821914263831028,
+  "worst": "F1 s1",
+  "coarse_dim_max": 158,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 16
+ },
+ "N32|geneo_tau0.3|C10000": {
+  "kappa_est_max": 11.328337517791507,
+  "worst": "F1 s1",
+  "coarse_dim_max": 235,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 23
+ },
+ "N32|geneo_tau0.3|C1e+06": {
+  "kappa_est_max": 11.3353803980647,
+  "worst": "F1 s1",
+  "coarse_dim_max": 235,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 23
+ },
+ "N32|geneo_tau0.3|C1e+08": {
+  "kappa_est_max": 11.335451182292122,
+  "worst": "F1 s1",
+  "coarse_dim_max": 235,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 23
+ },
+ "N32|amg_sa|C1": {
+  "kappa_est_max": 1.3181082639879829,
+  "worst": "barrier-like s1"
+ },
+ "N32|amg_sa|C100": {
+  "kappa_est_max": 7.12822389262753,
+  "worst": "F3q08 s1"
+ },
+ "N32|amg_sa|C10000": {
+  "kappa_est_max": 640.1232703698903,
+  "worst": "F3q08 s1"
+ },
+ "N32|amg_sa|C1e+06": {
+  "kappa_est_max": 63890.81999205551,
+  "worst": "F3q08 s1"
+ },
+ "N32|amg_sa|C1e+08": {
+  "kappa_est_max": 6389707.677983054,
+  "worst": "F3q08 s1"
+ },
+ "N32|amg_rs|C1": {
+  "kappa_est_max": 1.0544759115662712,
+  "worst": "F1 s0"
+ },
+ "N32|amg_rs|C100": {
+  "kappa_est_max": 4.142727275598568,
+  "worst": "F3q08 s1"
+ },
+ "N32|amg_rs|C10000": {
+  "kappa_est_max": 4.1516682890853955,
+  "worst": "F3q08 s1"
+ },
+ "N32|amg_rs|C1e+06": {
+  "kappa_est_max": 4.151982761958118,
+  "worst": "F3q08 s1"
+ },
+ "N32|amg_rs|C1e+08": {
+  "kappa_est_max": 4.1519862817034605,
+  "worst": "F3q08 s1"
+ },
+ "N64|as2_p1|C1": {
+  "kappa_est_max": 5.023848573638208,
+  "worst": "F1 s0"
+ },
+ "N64|as2_p1|C100": {
+  "kappa_est_max": 21.734996179046277,
+  "worst": "F3q08 s0"
+ },
+ "N64|as2_p1|C10000": {
+  "kappa_est_max": 941.4739824023287,
+  "worst": "F3q08 s0"
+ },
+ "N64|as2_p1|C1e+06": {
+  "kappa_est_max": 90640.98466047476,
+  "worst": "F3q08 s0"
+ },
+ "N64|as2_p1|C1e+08": {
+  "kappa_est_max": 9060089.207290795,
+  "worst": "F3q08 s0"
+ },
+ "N64|geneo_tau0.1|C1": {
+  "kappa_est_max": 31.470988144476472,
+  "worst": "F1 s0",
+  "coarse_dim_max": 60,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 1
+ },
+ "N64|geneo_tau0.1|C100": {
+  "kappa_est_max": 67.8741209121975,
+  "worst": "F2channel s0",
+  "coarse_dim_max": 220,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 6
+ },
+ "N64|geneo_tau0.1|C10000": {
+  "kappa_est_max": 71.11294150465204,
+  "worst": "F2channel s0",
+  "coarse_dim_max": 970,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 24
+ },
+ "N64|geneo_tau0.1|C1e+06": {
+  "kappa_est_max": 71.14635651553972,
+  "worst": "F2channel s0",
+  "coarse_dim_max": 970,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 24
+ },
+ "N64|geneo_tau0.1|C1e+08": {
+  "kappa_est_max": 71.14669136355462,
+  "worst": "F2channel s0",
+  "coarse_dim_max": 970,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 24
+ },
+ "N64|geneo_tau0.3|C1": {
+  "kappa_est_max": 8.714230372583406,
+  "worst": "F1 s0",
+  "coarse_dim_max": 160,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 3
+ },
+ "N64|geneo_tau0.3|C100": {
+  "kappa_est_max": 13.670442124605723,
+  "worst": "F2island s0",
+  "coarse_dim_max": 648,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 17
+ },
+ "N64|geneo_tau0.3|C10000": {
+  "kappa_est_max": 14.379808847043186,
+  "worst": "F2island s1",
+  "coarse_dim_max": 971,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 24
+ },
+ "N64|geneo_tau0.3|C1e+06": {
+  "kappa_est_max": 14.410950373472014,
+  "worst": "F1 s0",
+  "coarse_dim_max": 971,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 24
+ },
+ "N64|geneo_tau0.3|C1e+08": {
+  "kappa_est_max": 14.431256372553994,
+  "worst": "F1 s0",
+  "coarse_dim_max": 971,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 24
+ },
+ "N64|amg_sa|C1": {
+  "kappa_est_max": 1.4500476676930596,
+  "worst": "F3q08 s1"
+ },
+ "N64|amg_sa|C100": {
+  "kappa_est_max": 8.49310072417465,
+  "worst": "F3q08 s1"
+ },
+ "N64|amg_sa|C10000": {
+  "kappa_est_max": 762.5688459312305,
+  "worst": "F3q08 s0"
+ },
+ "N64|amg_sa|C1e+06": {
+  "kappa_est_max": 76099.05548178485,
+  "worst": "F3q08 s0"
+ },
+ "N64|amg_sa|C1e+08": {
+  "kappa_est_max": 7615938.516361736,
+  "worst": "F3q08 s0"
+ },
+ "N64|amg_rs|C1": {
+  "kappa_est_max": 1.0553129377455104,
+  "worst": "F1 s0"
+ },
+ "N64|amg_rs|C100": {
+  "kappa_est_max": 9.989090050743547,
+  "worst": "F3q08 s1"
+ },
+ "N64|amg_rs|C10000": {
+  "kappa_est_max": 9.901368467154667,
+  "worst": "F3q08 s1"
+ },
+ "N64|amg_rs|C1e+06": {
+  "kappa_est_max": 9.902843610918456,
+  "worst": "F3q08 s1"
+ },
+ "N64|amg_rs|C1e+08": {
+  "kappa_est_max": 9.902858945748829,
+  "worst": "F3q08 s1"
+ },
+ "N128|as2_p1|C1": {
+  "kappa_est_max": 5.021636377537707,
+  "worst": "F1 s0"
+ },
+ "N128|as2_p1|C100": {
+  "kappa_est_max": 22.191016946855406,
+  "worst": "F3q08 s0"
+ },
+ "N128|as2_p1|C10000": {
+  "kappa_est_max": 1066.714874115534,
+  "worst": "F3q08 s0"
+ },
+ "N128|as2_p1|C1e+06": {
+  "kappa_est_max": 101131.29120687454,
+  "worst": "F3q08 s0"
+ },
+ "N128|as2_p1|C1e+08": {
+  "kappa_est_max": 10105697.745815864,
+  "worst": "F3q08 s0"
+ },
+ "N128|geneo_tau0.1|C1": {
+  "kappa_est_max": 43.88318484873961,
+  "worst": "F1 s0",
+  "coarse_dim_max": 252,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 1
+ },
+ "N128|geneo_tau0.1|C100": {
+  "kappa_est_max": 56.85313108558268,
+  "worst": "F2island s0",
+  "coarse_dim_max": 1006,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 7
+ },
+ "N128|geneo_tau0.1|C10000": {
+  "kappa_est_max": 58.691338084480016,
+  "worst": "F2island s1",
+  "coarse_dim_max": 4290,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 28
+ },
+ "N128|geneo_tau0.1|C1e+06": {
+  "kappa_est_max": 58.50338258281425,
+  "worst": "F2island s1",
+  "coarse_dim_max": 4290,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 28
+ },
+ "N128|geneo_tau0.1|C1e+08": {
+  "kappa_est_max": 57.70709480437935,
+  "worst": "F2island s1",
+  "coarse_dim_max": 4290,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 28
+ },
+ "N128|geneo_tau0.3|C1": {
+  "kappa_est_max": 8.66728073969545,
+  "worst": "F1 s0",
+  "coarse_dim_max": 704,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 3
+ },
+ "N128|geneo_tau0.3|C100": {
+  "kappa_est_max": 14.026331689809423,
+  "worst": "F2island s0",
+  "coarse_dim_max": 2843,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 18
+ },
+ "N128|geneo_tau0.3|C10000": {
+  "kappa_est_max": 14.34160566272417,
+  "worst": "barrier-like s0",
+  "coarse_dim_max": 4291,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 28
+ },
+ "N128|geneo_tau0.3|C1e+06": {
+  "kappa_est_max": 14.467872196534593,
+  "worst": "barrier-like s0",
+  "coarse_dim_max": 4291,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 28
+ },
+ "N128|geneo_tau0.3|C1e+08": {
+  "kappa_est_max": 14.497423336170408,
+  "worst": "barrier-like s0",
+  "coarse_dim_max": 4291,
+  "subs_cap_binding_max": 0,
+  "n_per_sub_max": 28
+ },
+ "N128|amg_sa|C1": {
+  "kappa_est_max": 1.5592497311563251,
+  "worst": "F1 s0"
+ },
+ "N128|amg_sa|C100": {
+  "kappa_est_max": 9.533951028932863,
+  "worst": "F3q08 s1"
+ },
+ "N128|amg_sa|C10000": {
+  "kappa_est_max": 881.9623217184125,
+  "worst": "F3q08 s1"
+ },
+ "N128|amg_sa|C1e+06": {
+  "kappa_est_max": 88117.20306253101,
+  "worst": "F3q08 s1"
+ },
+ "N128|amg_sa|C1e+08": {
+  "kappa_est_max": 8688761.7684755,
+  "worst": "F3q08 s1"
+ },
+ "N128|amg_rs|C1": {
+  "kappa_est_max": 1.0565613229353101,
+  "worst": "F1 s0"
+ },
+ "N128|amg_rs|C100": {
+  "kappa_est_max": 32.25701154737446,
+  "worst": "F3q08 s1"
+ },
+ "N128|amg_rs|C10000": {
+  "kappa_est_max": 31.76225155949292,
+  "worst": "F3q08 s1"
+ },
+ "N128|amg_rs|C1e+06": {
+  "kappa_est_max": 31.512075985589792,
+  "worst": "F3q08 s1"
+ },
+ "N128|amg_rs|C1e+08": {
+  "kappa_est_max": 31.65047086845698,
+  "worst": "F3q08 s1"
+ }
+}

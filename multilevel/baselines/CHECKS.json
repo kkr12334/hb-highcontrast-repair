@@ -1,0 +1,171 @@
+{
+ "decomposition_N32": {
+  "info": {
+   "Nsub": 4,
+   "n_sub": 16,
+   "ncell": 8,
+   "ovl_coarse_cells": 1,
+   "local_dofs_min": 289,
+   "local_dofs_max": 361,
+   "mult_max": 4
+  },
+  "min_mult": 1,
+  "pou_max_dev_from_I": 0.0
+ },
+ "decomposition_N64": {
+  "info": {
+   "Nsub": 8,
+   "n_sub": 64,
+   "ncell": 8,
+   "ovl_coarse_cells": 1,
+   "local_dofs_min": 289,
+   "local_dofs_max": 361,
+   "mult_max": 4
+  },
+  "min_mult": 1,
+  "pou_max_dev_from_I": 0.0
+ },
+ "decomposition_N128": {
+  "info": {
+   "Nsub": 16,
+   "n_sub": 256,
+   "ncell": 8,
+   "ovl_coarse_cells": 1,
+   "local_dofs_min": 289,
+   "local_dofs_max": 361,
+   "mult_max": 4
+  },
+  "min_mult": 1,
+  "pou_max_dev_from_I": 0.0
+ },
+ "masks_N32": {
+  "F1_s0": {
+   "seed": 732000,
+   "n_high": 130,
+   "reproducible": true
+  },
+  "F1_s1": {
+   "seed": 732001,
+   "n_high": 153,
+   "reproducible": true
+  },
+  "F2channel_s0": {
+   "seed": 742000,
+   "n_high": 904,
+   "reproducible": true
+  },
+  "F2channel_s1": {
+   "seed": 742001,
+   "n_high": 1176,
+   "reproducible": true
+  },
+  "F2island_s0": {
+   "seed": 752000,
+   "n_high": 954,
+   "reproducible": true
+  },
+  "F2island_s1": {
+   "seed": 752001,
+   "n_high": 761,
+   "reproducible": true
+  },
+  "F3q08_s0": {
+   "seed": 762000,
+   "n_high": 684,
+   "reproducible": true
+  },
+  "F3q08_s1": {
+   "seed": 762001,
+   "n_high": 655,
+   "reproducible": true
+  },
+  "F4k8_s0": {
+   "seed": 772080,
+   "n_high": 9,
+   "reproducible": true
+  },
+  "F4k8_s1": {
+   "seed": 772081,
+   "n_high": 9,
+   "reproducible": true
+  },
+  "barrier-like_s0": {
+   "seed": 782000,
+   "n_high": 7095,
+   "reproducible": true
+  },
+  "barrier-like_s1": {
+   "seed": 782001,
+   "n_high": 6825,
+   "reproducible": true
+  }
+ },
+ "symmetry_N32_F1_s0_C1e8": {
+  "as2_p1": {
+   "rel_asym": 1.0758179928886575e-17,
+   "min_rayleigh_over_10_vectors": 0.8136099857862
+  },
+  "geneo_tau0.1": {
+   "rel_asym": 5.816522607052195e-12,
+   "min_rayleigh_over_10_vectors": 0.6233634740841564
+  },
+  "amg_sa": {
+   "rel_asym": 1.2839443537196117e-16,
+   "min_rayleigh_over_10_vectors": 0.401118994503845
+  },
+  "amg_rs": {
+   "rel_asym": 1.8543339544192836e-17,
+   "min_rayleigh_over_10_vectors": 0.4966996988339433
+  }
+ },
+ "geneo_pencil_N32_F1_s0_C1e8": {
+  "sub0_box(0, 18, 0, 18)": {
+   "lambdas": [
+    5.5324418689135074e-08,
+    1.6844888594193402e-07,
+    2.8157335319473307e-07,
+    0.47630021724134153,
+    0.7584947061941882,
+    0.8625413874478189,
+    0.867626577353845,
+    0.8858566795220228,
+    0.9042922345768096,
+    0.9305120539099623
+   ],
+   "max_normwise_backward_error_full_pencil": 2.1220002569814518e-10,
+   "neumann_matrix_eig_min": 0.015434597637288716,
+   "neumann_matrix_eig_2nd": 0.07374071418586867,
+   "neumann_matrix_eig_max": 355951336.124545
+  },
+  "sub5_box(14, 34, 14, 34)": {
+   "lambdas": [
+    -8.911835880644153e-16,
+    8.38948316143648e-08,
+    1.200428419540376e-07,
+    1.4930110387428589e-07,
+    2.458557487798658e-07,
+    2.543850659645539e-07,
+    0.2814280318962009,
+    0.46258040168671477,
+    0.5518192972340074,
+    0.6326158917072827
+   ],
+   "max_normwise_backward_error_full_pencil": 3.2495355827210166e-17,
+   "neumann_matrix_eig_min": -2.5870174325796297e-09,
+   "neumann_matrix_eig_2nd": 0.02225331007072612,
+   "neumann_matrix_eig_max": 355951336.11067355
+  }
+ },
+ "pcg_vs_scipy_N32_F1_s0_C1e8": {
+  "as2_p1": {
+   "pcg_iterations": 27,
+   "scipy_cg_iterations": 27,
+   "scipy_info": 0
+  },
+  "amg_rs": {
+   "pcg_iterations": 10,
+   "scipy_cg_iterations": 10,
+   "scipy_info": 0
+  }
+ }
+}

@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the paper and this release."
+title: "hb-highcontrast-repair: code and data for 'Hierarchical-basis splittings for non-aligned high-contrast coefficients: exact deficit count and contrast-monotone repair'"
+type: software
+authors:
+  - family-names: Ranjan
+    given-names: Kumar Kaushik
+    affiliation: "Department of Mechanical Engineering, Tolani Maritime Institute, Pune, India"
+license: MIT
+version: v1.0.0
+date-released: 2026-12-03
+repository-code: "https://github.com/kkr12334/hb-highcontrast-repair"
+abstract: >-
+  Code, registered protocols and records for a study of hierarchical-basis splittings of piecewise-linear elements
+  for two-valued coefficients with jumps resolved only on the fine mesh: the exact count of failing directions, a
+  class of contrast-monotone coarse maps, verified certificates of the component-harmonic repair at unit
+  coefficient on 270 registered cases (valid for every contrast), the 1,440 certificates of an earlier polynomial
+  construction, a registered structured-mesh study, an SPE10-derived test with certified constants, and exploratory
+  solver, multilevel and baseline computations.
+keywords:
+  - hierarchical basis
+  - algebraic multilevel iteration
+  - strengthened Cauchy-Schwarz constant
+  - non-aligned high-contrast coefficients
+  - kernel decomposition
+  - verified computation
+references:
+  - type: article
+    title: "Hierarchical-basis splittings for non-aligned high-contrast coefficients: exact deficit count and contrast-monotone repair"
+    authors:
+      - family-names: Ranjan
+        given-names: Kumar Kaushik
+    year: 2026
+    notes: "Manuscript."
+  - type: software
+    title: "OFW_NO: code and data release for Paper 2 (v2.0.1), source of the Study A records"
+    authors:
+      - family-names: Ranjan
+        given-names: Kumar Kaushik
+    doi: 10.5281/zenodo.24045984
+    year: 2026

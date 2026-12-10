@@ -1,0 +1,39 @@
+{
+  "title": "hb-highcontrast-repair: code and data for \"Hierarchical-basis splittings for non-aligned high-contrast coefficients: exact deficit count and contrast-monotone repair\"",
+  "upload_type": "software",
+  "description": "<p>Code, registered protocols and records behind every table and figure of the paper <em>Hierarchical-basis splittings for non-aligned high-contrast coefficients: exact deficit count and contrast-monotone repair</em> (K. K. Ranjan, 2026).</p><ul><li><strong>Study B</strong> (registered): verified certificates of the component-harmonic repair J<sub>H</sub> at unit coefficient on 270 cases, transferred to the exact pair and valid for every contrast C &ge; 1, with the frozen protocol, pilot, records and enclosure re-check.</li><li><strong>Study A</strong> (registered): the records and analysis scripts of the 1,440 certificates of the polynomial construction, copied unchanged from OFW_NO v2.0.1 (doi:10.5281/zenodo.24045984).</li><li>A registered structured-mesh study, which fails its criteria on dense random inclusions.</li><li>An SPE10-derived test: a thresholded two-dimensional layer of the SPE10 reservoir model at two placements of the coarse grid, with the deficit count predicted before any eigenvalue was computed and then confirmed, the constants, and C = 1 certificates valid for every C &ge; 1; and the same layer refined to about a million unknowns, with predicted counts and Lanczos estimates (no certificate). The SPE10 data are downloaded by a script, not redistributed.</li><li>Exploratory computations: anchored-channel example, two-level solver table, recursive J<sub>H</sub> K-cycle with AMG, GenEO-type and Schwarz baselines, contrast sweep, diagnostics.</li></ul><p><code>python reproduce.py</code> regenerates the tables and figures from the records and compares re-computed results with them. <code>EQUIVALENCE.txt</code> records how each released file relates to the original working file, and <code>tools/verify_hashes.py</code> checks the SHA-256 lists written when the studies were frozen. Code: MIT licence; records, documents and figures: CC BY 4.0 (<code>LICENSE-DATA.md</code>).</p>",
+  "creators": [
+    {
+      "name": "Ranjan, Kumar Kaushik",
+      "affiliation": "Department of Mechanical Engineering, Tolani Maritime Institute, Pune, India"
+    }
+  ],
+  "license": "mit-license",
+  "access_right": "open",
+  "version": "v1.0.0",
+  "keywords": [
+    "hierarchical basis",
+    "algebraic multilevel iteration",
+    "strengthened Cauchy-Schwarz constant",
+    "non-aligned high-contrast coefficients",
+    "kernel decomposition",
+    "verified computation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/kkr12334/hb-highcontrast-repair/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24045984",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24046031",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

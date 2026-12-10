@@ -1,0 +1,88 @@
+{
+ "source": "regenerated study (regenerate_2026-12-09): certificate and corrected transfer on the same matrix",
+ "table_theta_exact_rounded_up": {
+  "I0": {
+   "pair 1": 0.804,
+   "pair 2": 0.8295,
+   "pair 3": 0.846
+  },
+  "I+": {
+   "pair 1": 0.8337,
+   "pair 2": 0.8102,
+   "pair 3": 0.8445
+  },
+  "A": {
+   "pair 1": 0.7185,
+   "pair 2": 0.7599,
+   "pair 3": 0.8145
+  }
+ },
+ "table_theta_exact_raw": {
+  "I0": {
+   "pair 1": 0.8039260832306869,
+   "pair 2": 0.8294197613466786,
+   "pair 3": 0.8459064191561507
+  },
+  "I+": {
+   "pair 1": 0.8336881896252547,
+   "pair 2": 0.8101195636085036,
+   "pair 3": 0.8444344525117325
+  },
+  "A": {
+   "pair 1": 0.7184966171132644,
+   "pair 2": 0.7598254469904605,
+   "pair 3": 0.8144660250249786
+  }
+ },
+ "table_same_as_recheck_rev1": true,
+ "cases_per_cell": {
+  "I0": {
+   "1": 30,
+   "2": 30,
+   "3": 30
+  },
+  "I+": {
+   "1": 30,
+   "2": 30,
+   "3": 30
+  },
+  "A": {
+   "1": 30,
+   "2": 30,
+   "3": 30
+  }
+ },
+ "n_cases": 270,
+ "n_pass_registered": 270,
+ "n_pass_recheck": 270,
+ "n_pass_regenerated": 270,
+ "masks_with_any_non_pass": 0,
+ "all_certified_at_first_rung": true,
+ "backends": [
+  "cvxopt"
+ ],
+ "worst_case": {
+  "key": "barriers|60165|3|1",
+  "theta_exact": 0.8459064191561507,
+  "d": 147,
+  "n_f": 3,
+  "n_c": 4
+ },
+ "smallest_theta_exact": 0.5527657310215209,
+ "max_transfer_cost": 7.84615705740066e-11,
+ "max_theta_minus_estimate": 1.0000784615993297e-06,
+ "max_eta": 3.173897035643738e-10,
+ "max_rho": 9.156531985055773e-13,
+ "type0_cases": 34,
+ "type0_blocks": 35,
+ "max_J_nnz": 13504518,
+ "digest_unchanged_through_transfer": true,
+ "rebuilt_J_matches_registered": true,
+ "mean_term_understated_by_old_routine": 23,
+ "mean_term_largest_shortfall": 5.135813185032629e-33,
+ "max_change_vs_recheck_rev1": 8.881784197001252e-16,
+ "max_recheck_change": 2.220446049250313e-16,
+ "recheck_never_downward": true,
+ "recheck_same_J": true,
+ "clopper_pearson_95_upper_per_stratum": 0.09503385285530419
+}

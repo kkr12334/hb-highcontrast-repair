@@ -1,0 +1,6 @@
+/home/user/venv313/bin/python rerun_pilot_sample.py RERUN_PILOT.jsonl channels|44000|1 barriers|40037|2
+
+channels|44000|1 [0.62327, 0.483931, 0.483912, 0.483911, 0.483911]
+barriers|40037|2 [0.808453, 0.538755, 0.517035, 0.516884, 0.516882]
+
+[stderr]

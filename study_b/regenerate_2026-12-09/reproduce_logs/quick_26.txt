@@ -1,0 +1,44 @@
+/home/user/venv313/bin/python lambda_check.py
+
+F1         N= 8 Lambda max     6.3  n_max    3  overlap  1  min gap 0.254  min gap*(1+m*Lambda) 1.739
+F1         N=16 Lambda max     6.3  n_max    3  overlap  1  min gap 0.245  min gap*(1+m*Lambda) 1.790
+F1         N=32 Lambda max     6.3  n_max    3  overlap  1  min gap 0.242  min gap*(1+m*Lambda) 1.766
+F1         N=64 Lambda max     6.3  n_max    3  overlap  1  min gap 0.241  min gap*(1+m*Lambda) 1.759
+F2channel  N= 8 Lambda max   145.3  n_max   44  overlap  1  min gap 0.389  min gap*(1+m*Lambda) 44.760
+F2channel  N=16 Lambda max   653.6  n_max  168  overlap  1  min gap 0.395  min gap*(1+m*Lambda) 210.802
+F2channel  N=32 Lambda max  2824.4  n_max  624  overlap  1  min gap 0.390  min gap*(1+m*Lambda) 858.479
+F2channel  N=64 Lambda max 12320.2  n_max 2374  overlap  1  min gap 0.384  min gap*(1+m*Lambda) 3279.760
+F2island   N= 8 Lambda max   113.9  n_max   37  overlap  1  min gap 0.203  min gap*(1+m*Lambda) 17.113
+F2island   N=16 Lambda max   389.4  n_max  107  overlap  1  min gap 0.309  min gap*(1+m*Lambda) 111.676
+F2island   N=32 Lambda max  2018.8  n_max  466  overlap  1  min gap 0.330  min gap*(1+m*Lambda) 532.121
+F2island   N=64 Lambda max  8168.7  n_max 1663  overlap  1  min gap 0.349  min gap*(1+m*Lambda) 2227.106
+F3q08      N= 8 Lambda max    28.7  n_max   11  overlap  7  min gap 0.197  min gap*(1+m*Lambda) 20.729
+F3q08      N=16 Lambda max    36.5  n_max   14  overlap  9  min gap 0.133  min gap*(1+m*Lambda) 34.145
+F3q08      N=32 Lambda max    50.1  n_max   17  overlap  9  min gap 0.116  min gap*(1+m*Lambda) 32.945
+F3q08      N=64 Lambda max    64.2  n_max   23  overlap 11  min gap 0.100  min gap*(1+m*Lambda) 41.335
+F3q12      N= 8 Lambda max    53.0  n_max   19  overlap  9  min gap 0.154  min gap*(1+m*Lambda) 32.921
+F3q12      N=16 Lambda max    82.5  n_max   28  overlap 10  min gap 0.147  min gap*(1+m*Lambda) 44.008
+F3q12      N=32 Lambda max   101.6  n_max   33  overlap 11  min gap 0.101  min gap*(1+m*Lambda) 68.212
+F3q12      N=64 Lambda max   118.3  n_max   37  overlap 10  min gap 0.100  min gap*(1+m*Lambda) 74.841
+F4k12      N= 8 Lambda max    77.0  n_max   25  overlap  1  min gap 0.041  min gap*(1+m*Lambda) 3.171
+F4k12      N=16 Lambda max    77.0  n_max   25  overlap  1  min gap 0.034  min gap*(1+m*Lambda) 2.616
+F4k12      N=32 Lambda max    77.0  n_max   25  overlap  1  min gap 0.033  min gap*(1+m*Lambda) 2.537
+F4k12      N=64 Lambda max    77.0  n_max   25  overlap  1  min gap 0.032  min gap*(1+m*Lambda) 2.476
+F4k16      N= 8 Lambda max    77.0  n_max   25  overlap  1  min gap 0.041  min gap*(1+m*Lambda) 3.171
+F4k16      N=16 Lambda max   109.0  n_max   33  overlap  1  min gap 0.026  min gap*(1+m*Lambda) 2.838
+F4k16      N=32 Lambda max   109.0  n_max   33  overlap  1  min gap 0.023  min gap*(1+m*Lambda) 2.546
+F4k16      N=64 Lambda max   109.0  n_max   33  overlap  1  min gap 0.023  min gap*(1+m*Lambda) 2.527
+F4k2       N= 8 Lambda max    10.5  n_max    5  overlap  1  min gap 0.201  min gap*(1+m*Lambda) 2.312
+F4k2       N=16 Lambda max    10.5  n_max    5  overlap  1  min gap 0.199  min gap*(1+m*Lambda) 2.289
+F4k2       N=32 Lambda max    10.5  n_max    5  overlap  1  min gap 0.199  min gap*(1+m*Lambda) 2.284
+F4k2       N=64 Lambda max    10.5  n_max    5  overlap  1  min gap 0.199  min gap*(1+m*Lambda) 2.282
+F4k4       N= 8 Lambda max    21.5  n_max    9  overlap  1  min gap 0.111  min gap*(1+m*Lambda) 2.503
+F4k4       N=16 Lambda max    21.5  n_max    9  overlap  1  min gap 0.113  min gap*(1+m*Lambda) 2.535
+F4k4       N=32 Lambda max    21.5  n_max    9  overlap  1  min gap 0.108  min gap*(1+m*Lambda) 2.418
+F4k4       N=64 Lambda max    21.5  n_max    9  overlap  1  min gap 0.107  min gap*(1+m*Lambda) 2.415
+F4k8       N= 8 Lambda max    47.5  n_max   17  overlap  1  min gap 0.059  min gap*(1+m*Lambda) 2.845
+F4k8       N=16 Lambda max    47.5  n_max   17  overlap  1  min gap 0.052  min gap*(1+m*Lambda) 2.541
+F4k8       N=32 Lambda max    47.5  n_max   17  overlap  1  min gap 0.051  min gap*(1+m*Lambda) 2.469
+F4k8       N=64 Lambda max    47.5  n_max   17  overlap  1  min gap 0.051  min gap*(1+m*Lambda) 2.456
+
+[stderr]

@@ -1,0 +1,6 @@
+/home/user/venv313/bin/python test_jh_type0.py
+
+one middle child {'Z': 3, 'n_f': 0, 'n_c': 1, 'd': 2, 'n_floating_fine': 1, 'n_high_fine_triangles': 1, 'n_fine_components': 1, 'n_free': 225, 'n_coarse_free': 49, 'n_detail': 176} type0 sizes [3] mean 1.850371707708594e-17 pinvdiff 2.7755575615628914e-16 resid 7.401486830834375e-17 g=p 6.167905692361985e-18 #mu<1e-3 2 g2 C=1 0.4867 C=1e8 0.4867 maxinc -1.09e-12
+two middle children {'Z': 4, 'n_f': 0, 'n_c': 1, 'd': 3, 'n_floating_fine': 1, 'n_high_fine_triangles': 2, 'n_fine_components': 1, 'n_free': 225, 'n_coarse_free': 49, 'n_detail': 176} type0 sizes [5] mean 2.2204460492503132e-17 pinvdiff 3.3306690738754696e-16 resid 8.604228440844961e-17 g=p 1.2490009027033032e-18 #mu<1e-3 3 g2 C=1 0.5023 C=1e8 0.4864 maxinc 4.29e-13
+
+[stderr]

@@ -1,0 +1,12 @@
+/home/user/venv313/bin/python test_enclose_rev2.py
+
+PASS two-row case: revision 2 equals 1/128 {'got': 0.0078125}
+PASS two-row case: revision 1 understated it (the defect) {'rev1': 2e-323}
+PASS high-numbered columns 47 and 49: rounded-up exact value {'got': 0.0833333324026171, 'exact': 0.08333333240261709}
+PASS high-numbered columns: revision 1 missed them {'rev1': 7e-323}
+PASS 200 random cases: one rounding up of the exact value {'largest_excess': 2.7742023088371772e-17}
+PASS digest: same matrix in COO, CSC, with duplicates and explicit zeros {}
+PASS digest: one ulp in one entry changes it {}
+PASS digest: shape is part of it {}
+
+[stderr]

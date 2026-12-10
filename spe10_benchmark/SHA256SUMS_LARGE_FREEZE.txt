@@ -1,0 +1,6 @@
+# Frozen before any count or eigenvalue at r = 9 was computed, 2026-12-07T10:52:46Z
+40e4c6989ecc4d8d09e0dbb33d0d4671a438b4a3611db9e7254a710a0ea421dc  PROTOCOL_SPE10_LARGE.md
+ca465830abe6f245472f6dcd4f5558cfd9c112e62773e7dbed8628ccf9ec7867  spe10big.py
+ee50579e36537ab1cac626b54721d0955b09e529437500bdeda712a9d2c5d3f7  07_large_counts.py
+77f7a8907c11298a3244d792f59b87da541c7fb47bf14d4a4b44fbd99042039c  08_large_gamma.py
+f6567862986fcbcedbde1ed3cea92ce67ed57310bc205bf3659ef6e1f59d2688  ../pipeline/ext/ir/jh_c1_2026-11-30/jh.py

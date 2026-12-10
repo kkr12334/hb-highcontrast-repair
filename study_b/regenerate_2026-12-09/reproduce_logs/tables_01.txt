@@ -1,0 +1,89 @@
+/home/user/venv313/bin/python -I scripts/paper_tables_rev1.py records/carch records/t01 PAPER_TABLES_REV1_2026-11-06.json
+
+{
+ "n_pass": 1440,
+ "masks_passing_per_stratum": {
+  "I0": 30,
+  "I+": 30,
+  "A": 30
+ },
+ "A_by_family": {
+  "barriers": 15,
+  "channels": 15
+ },
+ "max_certified_up4": {
+  "I0": {
+   "1": 0.008935,
+   "2": 0.014430000000000002,
+   "3": 0.158,
+   "4": 0.6474000000000001
+  },
+  "I+": {
+   "1": 0.008355999999999999,
+   "2": 0.013370000000000002,
+   "3": 0.03379,
+   "4": 0.6482
+  },
+  "A": {
+   "1": 0.0070739999999999996,
+   "2": 0.010020000000000001,
+   "3": 0.0228,
+   "4": 0.6482
+  }
+ },
+ "n_plain": 1339,
+ "n_icc": 101,
+ "icc_by_pair_C": {
+  "pair3|1e+08": 50,
+  "pair4|1e+08": 22,
+  "pair3|1e+06": 14,
+  "pair2|1e+08": 14,
+  "pair1|1e+08": 1
+ },
+ "icc_by_stratum": {
+  "I0": 61,
+  "I+": 40,
+  "A": 0
+ },
+ "n_est_above_0.75": 0,
+ "b_excursions": {
+  "n": 4,
+  "masks": [
+   "barriers 60871 (I0)"
+  ],
+  "pairs": [
+   3
+  ],
+  "b_range": [
+   3.2226809193546457,
+   3.2980804227661973
+  ],
+  "cert_range": [
+   0.02422336824018503,
+   0.11333158164629285
+  ]
+ },
+ "max_deflation_rank": 2,
+ "max_Q_column": 5,
+ "max_Q_total": 6,
+ "min_S_margin": {
+  "margin": 324,
+  "measured": 48729,
+  "limit": 49053,
+  "key": "barriers|60041|1|100"
+ },
+ "n_deflated_rows": 136,
+ "n_aligned_rows": 360,
+ "n_aligned_nonpair4": 0
+}
+1 {'application_only': 0.02699, 'k64_per_field': 0.01647, 'k64_application_per_field': 0.00625, 'k64_recomputed': 0.01647, 'end_to_end': 0.5646, 'baseline_level': [4], 'baseline_median_s': 0.04382, 'baseline_e2e_median_s': 0.05039, 'numerator_median_s': 0.02813, 'storage_bytes_median': 69768.0} {'n': 360, 'median': 0.6509, 'min': 0.1652, 'max': 0.9757, 'frac_le_1': 1.0}
+2 {'application_only': 0.05009, 'k64_per_field': 0.0409, 'k64_application_per_field': 0.03168, 'k64_recomputed': 0.0409, 'end_to_end': 0.60095, 'baseline_level': [4], 'baseline_median_s': 0.04382, 'baseline_e2e_median_s': 0.05039, 'numerator_median_s': 0.03003, 'storage_bytes_median': 311752.0} {'n': 360, 'median': 0.6907, 'min': 0.1896, 'max': 1.1377, 'frac_le_1': 0.9861}
+3 {'application_only': 0.16274, 'k64_per_field': 0.20097, 'k64_application_per_field': 0.19003, 'k64_recomputed': 0.20097, 'end_to_end': 0.7655, 'baseline_level': [4], 'baseline_median_s': 0.04382, 'baseline_e2e_median_s': 0.05039, 'numerator_median_s': 0.03933, 'storage_bytes_median': 1315296.0} {'n': 360, 'median': 0.8805, 'min': 0.2589, 'max': 1.4209, 'frac_le_1': 0.6833}
+4 {'application_only': 0.00675, 'k64_per_field': 0.01294, 'k64_application_per_field': 0.00411, 'k64_recomputed': 0.01294, 'end_to_end': 0.4894, 'baseline_level': [5], 'baseline_median_s': 0.19235, 'baseline_e2e_median_s': 0.22146, 'numerator_median_s': 0.10863, 'storage_bytes_median': None} {'n': 360, 'median': 0.5593, 'min': 0.1442, 'max': 0.8871, 'frac_le_1': 1.0}
+pair3 I0 {'n': 120, 'median': 0.7124, 'min': 0.2589, 'max': 1.1892, 'frac_le_1': 0.8833}
+pair3 I+ {'n': 120, 'median': 0.8013, 'min': 0.4179, 'max': 1.0598, 'frac_le_1': 0.9333}
+pair3 A {'n': 120, 'median': 1.095, 'min': 0.7794, 'max': 1.4209, 'frac_le_1': 0.2333}
+{'0.1': 599, '0.3': 202, '0.5': 202, '0.03': 324, '0.01': 84, '0.001': 7, '0.003': 19, '0.0001': 3} True
+{'pair1': {'median_ratio': 0.24108033240539062, 'n_faster': 360, 'n': 360}, 'pair2': {'median_ratio': 0.6408913045473991, 'n_faster': 360, 'n': 360}, 'pair3': {'median_ratio': 1.2236838235895833, 'n_faster': 11, 'n': 360}, 'pair4': {'median_ratio': 0.6135043041629791, 'n_faster': 360, 'n': 360}} [0.6033562208130481, 0.6481388017127335]
+
+[stderr]

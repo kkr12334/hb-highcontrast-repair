@@ -1,0 +1,20 @@
+counts {'Z': 8, 'n_f': 0, 'n_c': 0, 'd': 8, 'n_floating_fine': 0, 'n_high_fine_triangles': 38, 'n_fine_components': 1, 'n_free': 225, 'n_coarse_free': 49, 'n_detail': 176} 
+salvage {'Z': 8, 'n_f': 0, 'n_c': 0, 'd': 8, 'n_coarse_free': 49} 
+hbcbs {'Z': 8, 'n_f': 0, 'n_c': 0, 'd': 8, 'n_islands': 0, 'max_island_coarse_nodes': 0}
+{'fine_triangle_sets_equal': True, 'high_mask_transfer_count': 38, 'high_mask_hbcbs_centroids_equal_transfer': True, 'free_and_coarse_ordering_equal': True, 'max_abs_P_diff': 0.0, 'max_abs_JR_diff': 0.0, 'max_abs_JH_new_minus_hbcbs_old_variant': 2.220446049250313e-16, 'max_abs_A_diff_C1e8_rel': 2.235174179077148e-16}
+JH {'n_blocks': 1, 'n_type0_blocks': 0, 'max_block': 26, 'resid_rel_GwwJf_plus_Gwc': 7.102033899732655e-17, 'right_inverse_err': 0.0, 'max_abs_diff_vs_full_pinv': 1.142689858579276e-15, 'Gww_rows_outside_blocks_zero': True, 'max_abs_JH_minus_P': 0.5801201722525134} g=p 6.10622663543836e-16
+n_mu_below_1em3_at_C1e8 8
+count_equals_d True
+mu_d_at_C1e8 7.575021228895129e-08
+mu_dplus1_at_C1e8 0.5320664905311425
+gap_ratio_mu_dplus1_over_mu_d_at_C1e8 7023960.388408683
+loglog_slopes_C_1e4_to_1e8 [-0.9999785077720966, -0.9999791747412122, -0.999963081728491, -0.9999637334382999, -0.9999629773694351, -0.9999630561642031, -0.9999399168418958, -0.999945074576023, -1.2093198686767574e-07, -1.3301707492378576e-07]
+JH_gamma2_max_increment -6.180411737943814e-11
+JH_gamma2_nonincreasing_tol_1em12 True
+JR_gamma2_max_increment 0.020221097034480384
+gamma2_at_C1 {'std': 0.4903003562089485, 'JR': 0.7929105642904518, 'JH': 0.6219060538974219}
+gamma2_at_C1e8 {'std': 0.9999999736870949, 'JR': 0.9100206649052601, 'JH': 0.4723716743946679}
+one_minus_gamma2_std_at_C1e8 2.6312905126598198e-08
+C_times_mu_k_at_C1e8 [2.63129051265982, 2.6312905153507025, 4.578895160105817, 4.578895164680378, 4.666317088460185, 4.666317089028683, 7.575021168990015, 7.575021228895129]
+max rel diff reversed/direct 8.723732490565735e-09
+seconds 0.3052036762237549

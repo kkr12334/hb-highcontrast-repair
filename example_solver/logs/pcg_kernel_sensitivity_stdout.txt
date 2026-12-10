@@ -1,0 +1,5 @@
+default rc 0
+threads1 rc 0
+Sandybridge rc 0
+Prescott rc 0
+Haswell rc 3221225477

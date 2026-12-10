@@ -1,0 +1,5 @@
+/home/user/venv313/bin/python example_jstar.py
+
+{'dim_W0': 150, 'kappa1': 2.7647056232318663, 'resid_g': 9.70082572514902e-17, 'resid_alo_orth': 2.006038197641091e-16, 'Jstar_le_JH': True, 'Jstar_monotone': True, 'bound_holds': True} J* at C=1 0.4986, 1e8 1.16e-08; JH 0.6219 0.4724
+
+[stderr]

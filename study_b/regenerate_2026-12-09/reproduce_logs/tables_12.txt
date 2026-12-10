@@ -1,0 +1,5 @@
+/home/user/venv313/bin/python make_fig_example_v2.py
+
+written fig_example_v2.pdf
+
+[stderr]

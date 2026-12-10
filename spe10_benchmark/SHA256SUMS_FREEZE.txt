@@ -1,0 +1,7 @@
+# Frozen before spe_perm.dat was opened, 2026-12-07T08:55:03Z
+0a099a4a8816fe94446af29043ab1b1ebe701086774e439fe30f6e84bdc58fd8  PROTOCOL_SPE10.md
+5fdc5367d49e4c2515b9f9f15892048171329a8584bb55f817fc4ac47b9c1d11  spe10lib.py
+d24d1ff2a9c5da4ac892c777f4e7e4b769410060517dd0278a035a944acb0879  01_screen.py
+f6567862986fcbcedbde1ed3cea92ce67ed57310bc205bf3659ef6e1f59d2688  ../pipeline/ext/ir/jh_c1_2026-11-30/jh.py
+688bc64b3e5ab3a3a8e38dbf1c07fe4ddc5ca6f882737278df8fad76a5ad061c  ../pipeline/ext/ir/jh_c1_2026-11-30/enclose_rev1.py
+5ed1ad93bf350024c98c154df2bb58a143406f7de5886af23a30a7c2b678cf10  ../pipeline/ext/ir/cert/icc_cert.py

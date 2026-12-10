@@ -1,0 +1,8 @@
+/home/user/venv313/bin/python -I scripts/make_figures.py inputs/L1_CHECK_2026-10-25.json inputs/IR1_SPECTRA_KR1.json records/carch records/t01 fig
+
+figures written; key values:
+fig3_I0_pair4 {'n': 120, 'max': 0.6473249394246454, 'median': 0.6079893335846184}
+fig3_A_pair3 {'n': 120, 'max': 0.02279993926173011, 'median': 0.009522810947118564}
+fig4_A_pair3 {'n': 120, 'median': 1.095004884499994}
+
+[stderr]

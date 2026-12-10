@@ -1,0 +1,8 @@
+/home/user/venv313/bin/python run_certificate.py confirmation RERUN_REG.jsonl --pairs 1,2 --keys barriers|60000,channels|66000
+
+barriers|60000|1|1 PASS {'estimate': 0.6627420646952351, 'certified_stored': 0.6627430646952351, 'theta_exact': 0.6627430647091163, 'eta': 3.509911764008275e-11, 'rho': 1.9474223087826194e-13, 'seconds': 12.904591083526611} 
+channels|66000|1|1 PASS {'estimate': 0.6144254363167895, 'certified_stored': 0.6144264363167895, 'theta_exact': 0.6144264363254681, 'eta': 1.780833465925128e-11, 'rho': 1.9474223087826194e-13, 'seconds': 2.0489397048950195} 
+barriers|60000|2|1 PASS {'estimate': 0.7471631282072194, 'certified_stored': 0.7471641282072194, 'theta_exact': 0.7471641282305473, 'eta': 9.094477544276671e-11, 'rho': 4.0174251623022504e-13, 'seconds': 28.228629112243652} 
+channels|66000|2|1 PASS {'estimate': 0.6450998422592615, 'certified_stored': 0.6451008422592616, 'theta_exact': 0.6451008422822203, 'eta': 5.361848315701038e-11, 'rho': 4.0174251623022504e-13, 'seconds': 4.110265493392944} 
+
+[stderr]

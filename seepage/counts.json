@@ -1,0 +1,358 @@
+{
+ "what": "Combinatorial counts for the seepage-inspired benchmark (no eigenvalues computed here)",
+ "created": "2026-12-01T10:35:11",
+ "DESIGN_md_sha256": "65d1b42d995eb9253e17affff3267b8ec8899c2733de473a3a7fe0f1c1d98d36",
+ "mesh": {
+  "domain": [
+   2.0,
+   1.0
+  ],
+  "coarse": [
+   20,
+   10
+  ],
+  "fine": [
+   40,
+   20
+  ],
+  "H": 0.1,
+  "h": 0.05,
+  "n_fine_nodes": 861,
+  "n_fine_triangles": 1600,
+  "n_coarse_nodes": 231,
+  "n_dirichlet_fine_nodes": 26,
+  "n_dirichlet_coarse_nodes": 14,
+  "n_free_fine": 835,
+  "n_free_coarse": 217,
+  "n_free_detail": 618
+ },
+ "gamma_D": "y = 1 and (x <= 0.6 or x >= 1.4); natural (no-flow) elsewhere",
+ "features": {
+  "wall": {
+   "cells": {
+    "a": [
+     19,
+     20
+    ],
+    "b": [
+     9,
+     19
+    ]
+   },
+   "n_fine_triangles": 44,
+   "x": [
+    0.95,
+    1.05
+   ],
+   "y": [
+    0.45,
+    1.0
+   ]
+  },
+  "clay": {
+   "cells": {
+    "a": [
+     27,
+     32
+    ],
+    "b": [
+     3,
+     6
+    ]
+   },
+   "n_fine_triangles": 48,
+   "x": [
+    1.35,
+    1.65
+   ],
+   "y": [
+    0.15,
+    0.35
+   ]
+  },
+  "lens": {
+   "cell": [
+    30,
+    5,
+    0
+   ],
+   "n_fine_triangles": 1,
+   "vertices_xy": [
+    [
+     1.5,
+     0.25
+    ],
+    [
+     1.55,
+     0.25
+    ],
+    [
+     1.55,
+     0.3
+    ]
+   ]
+  }
+ },
+ "variants": {
+  "main": {
+   "n_high_triangles": 1509,
+   "nZ": 12,
+   "n_f": 0,
+   "n_c": 0,
+   "d": 12,
+   "dimX": 12,
+   "dimY": 0,
+   "n_type0": 1,
+   "Z_node_ids": [
+    430,
+    432,
+    434,
+    436,
+    438,
+    440,
+    592,
+    594,
+    634,
+    636,
+    676,
+    678
+   ],
+   "Z_xy": [
+    [
+     1.0,
+     0.5
+    ],
+    [
+     1.0,
+     0.6
+    ],
+    [
+     1.0,
+     0.7
+    ],
+    [
+     1.0,
+     0.8
+    ],
+    [
+     1.0,
+     0.9
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.4,
+     0.2
+    ],
+    [
+     1.4,
+     0.3
+    ],
+    [
+     1.5,
+     0.2
+    ],
+    [
+     1.5,
+     0.3
+    ],
+    [
+     1.6,
+     0.2
+    ],
+    [
+     1.6,
+     0.3
+    ]
+   ],
+   "fine_components": [
+    {
+     "n_triangles": 1508,
+     "n_vertices": 835,
+     "anchored": true,
+     "n_free_coarse_nodes": 205,
+     "n_coarse_nodes_incl_dirichlet": 219,
+     "n_dirichlet_vertices": 26,
+     "kind": "anchored"
+    },
+    {
+     "n_triangles": 1,
+     "n_vertices": 3,
+     "anchored": false,
+     "n_free_coarse_nodes": 0,
+     "n_coarse_nodes_incl_dirichlet": 0,
+     "n_dirichlet_vertices": 0,
+     "kind": "type0",
+     "vertices_xy": [
+      [
+       1.5,
+       0.25
+      ],
+      [
+       1.55,
+       0.25
+      ],
+      [
+       1.55,
+       0.3
+      ]
+     ]
+    }
+   ],
+   "coarse_components": [
+    {
+     "n_coarse_triangles": 397,
+     "anchored": true
+    }
+   ],
+   "n_coarse_high_triangles": 397,
+   "n_free_detail_not_in_high": 11,
+   "predicted_nullity_Gww": 12,
+   "lens_check": {
+    "vertices_are_coarse": [
+     false,
+     false,
+     false
+    ],
+    "vertices_on_gamma_D": [
+     false,
+     false,
+     false
+    ],
+    "vertices_shared_with_other_high_triangles": [
+     false,
+     false,
+     false
+    ],
+    "own_component_n_triangles": 1,
+    "own_component_kind": "type0",
+    "coarse_triangle_of_lens_xy": [
+     [
+      1.5,
+      0.2
+     ],
+     [
+      1.6,
+      0.3
+     ],
+     [
+      1.5,
+      0.3
+     ]
+    ],
+    "lens_coarse_triangle_vertices_in_Z": [
+     true,
+     true,
+     true
+    ],
+    "is_type0": true
+   }
+  },
+  "control_no_lens": {
+   "n_high_triangles": 1508,
+   "nZ": 12,
+   "n_f": 0,
+   "n_c": 0,
+   "d": 12,
+   "dimX": 12,
+   "dimY": 0,
+   "n_type0": 0,
+   "Z_node_ids": [
+    430,
+    432,
+    434,
+    436,
+    438,
+    440,
+    592,
+    594,
+    634,
+    636,
+    676,
+    678
+   ],
+   "Z_xy": [
+    [
+     1.0,
+     0.5
+    ],
+    [
+     1.0,
+     0.6
+    ],
+    [
+     1.0,
+     0.7
+    ],
+    [
+     1.0,
+     0.8
+    ],
+    [
+     1.0,
+     0.9
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.4,
+     0.2
+    ],
+    [
+     1.4,
+     0.3
+    ],
+    [
+     1.5,
+     0.2
+    ],
+    [
+     1.5,
+     0.3
+    ],
+    [
+     1.6,
+     0.2
+    ],
+    [
+     1.6,
+     0.3
+    ]
+   ],
+   "fine_components": [
+    {
+     "n_triangles": 1508,
+     "n_vertices": 835,
+     "anchored": true,
+     "n_free_coarse_nodes": 205,
+     "n_coarse_nodes_incl_dirichlet": 219,
+     "n_dirichlet_vertices": 26,
+     "kind": "anchored"
+    }
+   ],
+   "coarse_components": [
+    {
+     "n_coarse_triangles": 396,
+     "anchored": true
+    }
+   ],
+   "n_coarse_high_triangles": 396,
+   "n_free_detail_not_in_high": 14,
+   "predicted_nullity_Gww": 14
+  }
+ },
+ "feature_edges_on_coarse_lines": {
+  "wall_left": false,
+  "wall_right": false,
+  "wall_bottom": false,
+  "clay_left": false,
+  "clay_right": false,
+  "clay_bottom": false,
+  "clay_top": false
+ },
+ "control_counts_equal_main": true
+}

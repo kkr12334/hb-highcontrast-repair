@@ -1,0 +1,10 @@
+/home/user/venv313/bin/python table_sweep.py SWEEP_N64.json SWEEP_TABLE.json
+
+                                         separated     random (q = 0.08)      corridor (R = 9)         anchored band
+J_H K-cycle, built once                   17 / 1.9              26 / 2.9              20 / 1.8              12 / 4.1
+classical AMG (RS)                        14 / 0.9              22 / 1.1               7 / 0.4              10 / 0.5
+smoothed-aggregation AMG               2000 / 17.6           1265 / 13.7              11 / 1.4              10 / 1.3
+GenEO-type Schwarz                       42 / 32.4             32 / 32.3             25 / 32.2             36 / 33.1
+Schwarz, P1 coarse space                  30 / 1.3             369 / 4.4              18 / 1.3              28 / 1.3
+
+[stderr]

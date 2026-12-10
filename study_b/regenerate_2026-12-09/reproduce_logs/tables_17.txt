@@ -1,0 +1,5 @@
+/home/user/venv313/bin/python collect.py
+
+1080 records from 4 files; errors 0
+
+[stderr]

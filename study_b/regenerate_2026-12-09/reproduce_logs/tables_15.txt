@@ -1,0 +1,18 @@
+/home/user/venv313/bin/python 04_write_tex.py
+
+\section{A seepage-inspired benchmark}\label{sec:seepage}
+
+The cross-section $\Omega=(0,2)\times(0,1)$ has a prescribed head on the top edge for $x\le0.6$ and $x\ge1.4$ ($\Gamma_D$); the rest of the boundary, including the base of the structure $0.6<x<1.4$, is no-flow, so its nodes are unknowns. $\TcH$ has $20\times10$ squares cut along one diagonal; $\Th$ is its red refinement. Soil has conductivity $1$; a cutoff wall ($0.95\le x\le1.05$, depth $0.55$) and a clay lens ($[1.35,1.65]\times[0.15,0.35]$) have $1/C$, and all their edges cut coarse triangles. Hence $\Ohi$ is the complement of the low features: the cutoff is counted through it. A sand lens inside the clay, one fine triangle with no coarse vertex, is a type-0 component (Figure~\ref{fig:seepage}(a)).
+
+Before any eigenvalue was computed, the meshes gave $|Z|=12$ ($6$ coarse nodes on the line $x=1$ inside the cutoff, among them the free node on the no-flow base, and $6$ inside the clay), $n_f=0$, $n_c=0$, hence $d=12$ of $217$ coarse unknowns. The lens leaves $d$ unchanged: its coarse triangle's vertices already lie in $Z$, and that triangle joins the anchored coarse component. Removing the lens gives the same counts and the same number of eigenvalues near one.
+
+The spectrum confirms the count (Figure~\ref{fig:seepage}(b)). At $C=10^8$ exactly $12$ values $1-\lambda_k$ lie below $10^{-3}$. For $k\le12$, $C(1-\lambda_k)$ lies in $[1.84,3.77]$ and varies by at most $4.3\times10^{-6}$ (relative) for $10^6\le C\le10^8$, while $1-\lambda_{13}$ levels off at $0.377$. The standard constant rises from $\gamma^2_1=0.499$ to within $1.8\times10^{-8}$ of one at $C=10^8$. For $\JH$ (residual $\max|G_{ww}(\JH)_f+G_{wc}|=4.1\times10^{-15}$), $\gt^2_C(\JH)$ falls from $0.591$ at $C=1$ to $0.245$ at $C=10^8$, and it does not increase anywhere on the 33-point grid (Figure~\ref{fig:seepage}(c)). These are binary64 values, not certificates; the geometry is illustrative, not calibrated, and not a registered mask.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{fig/fig_seepage.pdf}
+\caption{Seepage-inspired benchmark. (a) Cross-section, with $\Gamma_D$, $\Ohi$, $\Olo$, the coarse mesh and the straddled nodes $Z$; the inset shows the fine mesh around the type-0 sand lens. (b) $1-\lambda_k$ against $C$ for $k\le d+3$; the $d=12$ blue curves decay like $C^{-1}$. (c) $\gamma^2_C$ of the standard split and $\gt^2_C(\JH)$.}\label{fig:seepage}
+\end{figure}
+
+approx. words in body (math counted as one word): 276
+
+[stderr]

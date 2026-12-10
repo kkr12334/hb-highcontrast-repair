@@ -1,0 +1,32 @@
+{
+ "level0_nodes": 84,
+ "level0_elements": 116,
+ "level0_boundary_nodes": 56,
+ "min_angle_deg": 21.17553963036453,
+ "free_nodes": {
+  "0": 28,
+  "1": 174,
+  "2": 814,
+  "3": 3486,
+  "4": 14398,
+  "5": 58494
+ },
+ "holes": [
+  [
+   0.3,
+   0.32,
+   0.12
+  ],
+  [
+   0.68,
+   0.62,
+   0.15
+  ],
+  [
+   0.3,
+   0.72,
+   0.1
+  ]
+ ],
+ "generator": "perforated_square(n=9, jitter=0.25, seed=0, min_angle_deg=15)"
+}

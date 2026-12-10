@@ -1,0 +1,20 @@
+/home/user/venv313/bin/python test_icc_cert.py reproduce
+
+PASS T0 stored row-sum residual kept (worked example) {"value": [8.881784197001252e-16, 0.0]}
+PASS T8 oracle cross-check: integer Bareiss = Fraction LDL^T, and brackets the float estimate {"n": 25}
+PASS T6 group checks (overlap, empty rejected; N^2 = 0, R^-1 = I - N exactly) {}
+PASS T1 sweep: soundness (certified => exact PD) on every case {"cases": 192}
+PASS T1 sweep: entrywise error bound dominates the exact error on every case {"cases": 192, "worst_ratio": 0.6368108013645106}
+PASS T1 sweep: ICC power at theta = est + 1e-3 within the design range C <= 1e8 (certified / exactly PD) {"certified": 18, "exact_pd": 18}
+PASS T1 sweep (reported, not required): power of plain and of C = 1e12 cases {"certified": 26, "exact_pd": 30, "not_certified": [{"C": 1000000000000.0, "high": "island+type0", "J": "blend0.7", "icc": false, "eps": 3.998111711732382e-06, "lmin": 3.5789099735368994e-12}, {"C": 1000000000000.0, "high": "type0", "J": "jacobi3", "icc": fals
+PASS T2 gate 0.8 below (C=100): exact proof; ICC verdict as expected; plain sound {"plain": true, "icc": true}
+PASS T2 gate 0.8 above (C=100): exact proof; ICC verdict as expected; plain sound {"plain": false, "icc": false}
+PASS T2 gate 0.8 below (C=1e+08): exact proof; ICC verdict as expected; plain sound {"plain": false, "icc": true}
+PASS T2 gate 0.8 above (C=1e+08): exact proof; ICC verdict as expected; plain sound {"plain": false, "icc": false}
+PASS T3 nearly singular (theta within 1e-12 of gamma2): sound, bound valid {"cases": 12, "certified": 0}
+PASS T4 perturbed stored row sums and asymmetric stored A: sound, bound valid {"cases": 16}
+PASS T5 near-constant group columns (noise 1e-14, 1e-10): sound, bound valid {"cases": 16}
+PASS T7 backends agree (numpy loop, LAPACK, CHOLMOD supernodal) {"cases": 4}
+ALL PASSED (407 s)
+
+[stderr]

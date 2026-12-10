@@ -1,0 +1,14 @@
+disc r=0.2        N= 8 d= 8 | C=1e8 it std  153 JR  33 (salv cols  32) JH  24 schw  35 | C=1 it std  21 JR  29 JH  25 schw  17 | 0.5s
+disc r=0.2        N=16 d=16 | C=1e8 it std  272 JR  45 (salv cols  45) JH  22 schw  39 | C=1 it std  21 JR  40 JH  28 schw  18 | 4.6s
+disc r=0.2        N=24 d=19 | C=1e8 it std  293 JR  44 (salv cols  44) JH  22 schw  42 | C=1 it std  22 JR  46 JH  25 schw  18 | 14.5s
+inclined channel  N= 8 d= 8 | C=1e8 it std   80 JR  27 (salv cols  27) JH  24 schw  31 | C=1 it std  21 JR  24 JH  24 schw  18 | 0.4s
+inclined channel  N=16 d=18 | C=1e8 it std  194 JR  35 (salv cols  35) JH  24 schw  35 | C=1 it std  21 JR  34 JH  24 schw  18 | 4.1s
+inclined channel  N=24 d=20 | C=1e8 it std  190 JR  45 (salv cols  45) JH  22 schw  34 | C=1 it std  22 JR  36 JH  25 schw  18 | 12.2s
+floating bar      N= 8 d=10 | C=1e8 it std  203 JR  33 (salv cols  33) JH  26 schw  34 | C=1 it std  21 JR  28 JH  26 schw  17 | 0.5s
+floating bar      N=16 d=14 | C=1e8 it std  262 JR  43 (salv cols  42) JH  22 schw  39 | C=1 it std  21 JR  38 JH  28 schw  18 | 4.4s
+floating bar      N=24 d=16 | C=1e8 it std  232 JR  56 (salv cols  56) JH  22 schw  38 | C=1 it std  22 JR  42 JH  25 schw  18 | 13.3s
+5 discs r=0.08    N= 8 d=20 | C=1e8 it std  274 JR  39 (salv cols  39) JH  26 schw  66 | C=1 it std  20 JR  40 JH  29 schw  17 | 0.5s
+5 discs r=0.08    N=16 d=29 | C=1e8 it std  326 JR  53 (salv cols  53) JH  24 schw  51 | C=1 it std  21 JR  57 JH  29 schw  18 | 5.1s
+5 discs r=0.08    N=24 d=47 | C=1e8 it std  461 JR  63 (salv cols  63) JH  22 schw  48 | C=1 it std  22 JR  69 JH  28 schw  18 | 17.3s
+
+[stderr]

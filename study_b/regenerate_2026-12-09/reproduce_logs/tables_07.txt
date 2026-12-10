@@ -1,0 +1,10 @@
+/home/user/venv313/bin/python table_study_b.py STUDY_B_TABLE.json
+
+Stratum   pair 1   pair 2   pair 3
+I0         0.8040   0.8295   0.8460
+I+         0.8337   0.8102   0.8445
+A          0.7185   0.7599   0.8145
+worst case {'key': 'barriers|60165|3|1', 'theta_exact_rev1': 0.8459064191561506, 'd': 147, 'n_f': 3, 'n_c': 4}
+passes 270 / 270 ; re-check passes 270
+
+[stderr]

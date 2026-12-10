@@ -1,0 +1,15 @@
+/home/user/venv313/bin/python 01_counts.py
+
+main: |Z|=12 n_f=0 n_c=0 d=12 dimX=12 dimY=0 type0=1
+   Z: [[1.0, 0.5], [1.0, 0.6], [1.0, 0.7], [1.0, 0.8], [1.0, 0.9], [1.0, 1.0], [1.4, 0.2], [1.4, 0.3], [1.5, 0.2], [1.5, 0.3], [1.6, 0.2], [1.6, 0.3]]
+   fine comps: [('anchored', 1508), ('type0', 1)]
+   coarse comps: [{'n_coarse_triangles': 397, 'anchored': True}]
+control_no_lens: |Z|=12 n_f=0 n_c=0 d=12 dimX=12 dimY=0 type0=0
+   Z: [[1.0, 0.5], [1.0, 0.6], [1.0, 0.7], [1.0, 0.8], [1.0, 0.9], [1.0, 1.0], [1.4, 0.2], [1.4, 0.3], [1.5, 0.2], [1.5, 0.3], [1.6, 0.2], [1.6, 0.3]]
+   fine comps: [('anchored', 1508)]
+   coarse comps: [{'n_coarse_triangles': 396, 'anchored': True}]
+lens check: {'vertices_are_coarse': [False, False, False], 'vertices_on_gamma_D': [False, False, False], 'vertices_shared_with_other_high_triangles': [False, False, False], 'own_component_n_triangles': 1, 'own_component_kind': 'type0', 'coarse_triangle_of_lens_xy': [[1.5, 0.2], [1.6, 0.3], [1.5, 0.3]], 'lens_coarse_triangle_vertices_in_Z': [True, True, True], 'is_type0': True}
+edges on coarse lines: {'wall_left': False, 'wall_right': False, 'wall_bottom': False, 'clay_left': False, 'clay_right': False, 'clay_bottom': False, 'clay_top': False}
+mesh: {'domain': [2.0, 1.0], 'coarse': [20, 10], 'fine': [40, 20], 'H': 0.1, 'h': 0.05, 'n_fine_nodes': 861, 'n_fine_triangles': 1600, 'n_coarse_nodes': 231, 'n_dirichlet_fine_nodes': 26, 'n_dirichlet_coarse_nodes': 14, 'n_free_fine': 835, 'n_free_coarse': 217, 'n_free_detail': 618}
+
+[stderr]

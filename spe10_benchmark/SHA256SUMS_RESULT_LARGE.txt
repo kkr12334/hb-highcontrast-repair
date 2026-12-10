@@ -1,0 +1,4 @@
+# Records of the refined SPE10 runs (steps 7 and 8, PROTOCOL_SPE10_LARGE.md) when they finished, 2026-12-07 11:52 UTC
+86939656048b7a03e817388b21f5b7b3581911f707334f9e8662932b95887a54  LARGE.jsonl
+3ae560bc879155ff1715bbee86b0de2c09642a8e64a8e960504b55d2215f3979  logs/07_large_counts.log
+0b3292fc8c408f7168a5712f58b4232e751672d6da8fbb27118ef75ec568fbff  logs/08_large_gamma.log

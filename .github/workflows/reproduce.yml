@@ -1,0 +1,31 @@
+# Re-runs the release checks on a clean Linux machine with the pinned packages: SHA-256 lists, every table and figure
+# from the records, the quick re-computations, sample Study B certificates with the certifier's test suite (cvxopt),
+# and the AMG baselines and contrast sweep (pyamg). The summary and logs are kept as a workflow artifact.
+name: reproduce
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install the pinned packages
+        run: python -m pip install -r requirements.txt
+      - name: Reproduce and compare
+        run: python reproduce.py hashes tables quick certificates baselines
+      - name: Keep the summary and logs
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: reproduce-summary
+          path: |
+            _reproduce/SUMMARY.txt
+            _reproduce/logs/

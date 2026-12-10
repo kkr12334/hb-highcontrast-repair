@@ -1,0 +1,10 @@
+/home/user/venv313/bin/python test_enclose.py
+
+PASS stored A_1 close to exact Galerkin, pair 1 {'dA_norm': 1.0059728121525048e-14, 'sym': False}
+PASS stored A_1 close to exact Galerkin, pair 2 {'dA_norm': 5.184887820459448e-15, 'sym': False}
+PASS stored A_1 close to exact Galerkin, pair 3 {'dA_norm': 2.9529999160261476e-15, 'sym': True}
+PASS certify_lmin: below true lambda_min certifies, above does not {'lam': 0.00010893383964982739}
+PASS certified_lmin_lower <= true value {'lo': 9.804045568467224e-05}
+PASS transfer(theta,0,0) >= theta, small; increasing in rho, eta {'t0': 0.8000000000000006, 't1': 0.8000003999996006, 't2': 0.8000001788853189}
+
+[stderr]

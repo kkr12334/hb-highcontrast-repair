@@ -1,0 +1,2 @@
+c60083c8e2c6f964228d289df6d54f52d01ea7c73c9d566b0288a5c21c731c26  PREDICTION.json
+7e5d613bf44dabaec2ed2dd7ebe87e79515bb77ac071dad9d33823efc37c7914  data/spe_perm.dat

@@ -1,0 +1,54 @@
+{
+ "n_icc": 101,
+ "n_plain_failed_through_gate": 79,
+ "gate_rung_reached_in_all_79": true,
+ "n_plain_certified_only_looser": 22,
+ "fail79_by_pair_C": {
+  "pair3|C=1e+08": 48,
+  "pair4|C=1e+08": 21,
+  "pair2|C=1e+08": 10
+ },
+ "fail79_est_range": [
+  2.5150004876179052e-05,
+  0.6481378017127335
+ ],
+ "fail79_min_plain_lmin_est_range": [
+  2.2281666648873873e-12,
+  1.887520897143883e-08
+ ],
+ "fail79_median_plain_shift_range": [
+  3.171847121300234e-10,
+  1.878346495124389e-07
+ ],
+ "fail79_icc_first_rung_lmin_est_range": [
+  5.124953832236257e-07,
+  0.014115529908154652
+ ],
+ "fail79_plain_attempts": 316,
+ "fail79_plain_attempts_with_lmin_est_below_shift": 316,
+ "icc101_first_rung_plain_est_below_shift": 101,
+ "icc101_first_rung_icc_est_above_shift": 101,
+ "icc101_icc_certified_at_first_rung": 101,
+ "tight22_plain_over_icc_bound_range": [
+  1.0009936610703816,
+  311.6998596860731
+ ],
+ "timing": {
+  "pair1": {
+   "case_wall_time_s_median": 10.437527656555176,
+   "final_successful_test_s_median": 0.41830611400007456
+  },
+  "pair2": {
+   "case_wall_time_s_median": 25.94760525226593,
+   "final_successful_test_s_median": 6.154347206500233
+  },
+  "pair3": {
+   "case_wall_time_s_median": 322.78211176395416,
+   "final_successful_test_s_median": 167.496641448
+  },
+  "pair4": {
+   "case_wall_time_s_median": 16.88415503501892,
+   "final_successful_test_s_median": 1.4838367245001791
+  }
+ }
+}

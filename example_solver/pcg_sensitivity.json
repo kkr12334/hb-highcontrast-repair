@@ -1,0 +1,1726 @@
+{
+ "description": "Rounding sensitivity of the PCG iteration counts (illustrative).\n\nReruns `solver_table.py --iters-only` in subprocesses under different OpenBLAS settings (same machine, same\ncode, same right-hand sides; only the floating-point kernels / thread count change), then reports for every\n(shape, N, C, preconditioner) the iteration counts per setting and the overall min/max, including the\n1e-12 right-hand-side perturbations done inside solver_table.py.  A setting whose process crashes is\nrecorded with its return code and left out.\nWrites logs/iters_<setting>.json and pcg_sensitivity.json.\n",
+ "settings": {
+  "default": {
+   "env": {},
+   "returncode": 0,
+   "ok": true
+  },
+  "threads1": {
+   "env": {
+    "OPENBLAS_NUM_THREADS": "1"
+   },
+   "returncode": 0,
+   "ok": true
+  },
+  "Sandybridge": {
+   "env": {
+    "OPENBLAS_CORETYPE": "Sandybridge"
+   },
+   "returncode": 0,
+   "ok": true
+  },
+  "Prescott": {
+   "env": {
+    "OPENBLAS_CORETYPE": "Prescott"
+   },
+   "returncode": 0,
+   "ok": true
+  },
+  "Haswell": {
+   "env": {
+    "OPENBLAS_CORETYPE": "Haswell"
+   },
+   "returncode": 3221225477,
+   "ok": false
+  }
+ },
+ "used_settings": [
+  "default",
+  "threads1",
+  "Sandybridge",
+  "Prescott"
+ ],
+ "rows": [
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 153,
+    "threads1": 152,
+    "Sandybridge": 151,
+    "Prescott": 149
+   },
+   "min_all": 149,
+   "max_all": 153
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 33,
+    "threads1": 32,
+    "Sandybridge": 32,
+    "Prescott": 32
+   },
+   "min_all": 32,
+   "max_all": 33
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 32,
+    "threads1": 33,
+    "Sandybridge": 32,
+    "Prescott": 32
+   },
+   "min_all": 32,
+   "max_all": 33
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 24,
+    "threads1": 24,
+    "Sandybridge": 24,
+    "Prescott": 24
+   },
+   "min_all": 24,
+   "max_all": 24
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 35,
+    "threads1": 35,
+    "Sandybridge": 35,
+    "Prescott": 35
+   },
+   "min_all": 35,
+   "max_all": 35
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 21,
+    "threads1": 21,
+    "Sandybridge": 21,
+    "Prescott": 21
+   },
+   "min_all": 21,
+   "max_all": 21
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 29,
+    "threads1": 29,
+    "Sandybridge": 29,
+    "Prescott": 29
+   },
+   "min_all": 29,
+   "max_all": 29
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 29,
+    "threads1": 29,
+    "Sandybridge": 29,
+    "Prescott": 29
+   },
+   "min_all": 29,
+   "max_all": 29
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 25,
+    "threads1": 25,
+    "Sandybridge": 25,
+    "Prescott": 25
+   },
+   "min_all": 25,
+   "max_all": 25
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 8,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 17,
+    "threads1": 17,
+    "Sandybridge": 17,
+    "Prescott": 17
+   },
+   "min_all": 17,
+   "max_all": 17
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 272,
+    "threads1": 272,
+    "Sandybridge": 271,
+    "Prescott": 271
+   },
+   "min_all": 270,
+   "max_all": 273
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 45,
+    "threads1": 45,
+    "Sandybridge": 45,
+    "Prescott": 45
+   },
+   "min_all": 45,
+   "max_all": 45
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 45,
+    "threads1": 45,
+    "Sandybridge": 45,
+    "Prescott": 45
+   },
+   "min_all": 41,
+   "max_all": 45
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 39,
+    "threads1": 39,
+    "Sandybridge": 39,
+    "Prescott": 39
+   },
+   "min_all": 39,
+   "max_all": 39
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 21,
+    "threads1": 21,
+    "Sandybridge": 21,
+    "Prescott": 21
+   },
+   "min_all": 21,
+   "max_all": 21
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 40,
+    "threads1": 40,
+    "Sandybridge": 40,
+    "Prescott": 40
+   },
+   "min_all": 40,
+   "max_all": 40
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 40,
+    "threads1": 40,
+    "Sandybridge": 40,
+    "Prescott": 40
+   },
+   "min_all": 40,
+   "max_all": 40
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 28,
+    "threads1": 28,
+    "Sandybridge": 28,
+    "Prescott": 28
+   },
+   "min_all": 28,
+   "max_all": 28
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 16,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 293,
+    "threads1": 294,
+    "Sandybridge": 291,
+    "Prescott": 291
+   },
+   "min_all": 289,
+   "max_all": 295
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 44,
+    "threads1": 44,
+    "Sandybridge": 50,
+    "Prescott": 50
+   },
+   "min_all": 44,
+   "max_all": 50
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 44,
+    "threads1": 50,
+    "Sandybridge": 44,
+    "Prescott": 44
+   },
+   "min_all": 44,
+   "max_all": 50
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 42,
+    "threads1": 42,
+    "Sandybridge": 42,
+    "Prescott": 42
+   },
+   "min_all": 42,
+   "max_all": 42
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 46,
+    "threads1": 46,
+    "Sandybridge": 46,
+    "Prescott": 46
+   },
+   "min_all": 46,
+   "max_all": 46
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 46,
+    "threads1": 46,
+    "Sandybridge": 46,
+    "Prescott": 46
+   },
+   "min_all": 46,
+   "max_all": 46
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 25,
+    "threads1": 25,
+    "Sandybridge": 25,
+    "Prescott": 25
+   },
+   "min_all": 25,
+   "max_all": 25
+  },
+  {
+   "shape": "disc r=0.2",
+   "N": 24,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 80,
+    "threads1": 80,
+    "Sandybridge": 80,
+    "Prescott": 80
+   },
+   "min_all": 79,
+   "max_all": 81
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 27,
+    "threads1": 27,
+    "Sandybridge": 27,
+    "Prescott": 27
+   },
+   "min_all": 27,
+   "max_all": 27
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 27,
+    "threads1": 27,
+    "Sandybridge": 27,
+    "Prescott": 27
+   },
+   "min_all": 27,
+   "max_all": 27
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 24,
+    "threads1": 24,
+    "Sandybridge": 24,
+    "Prescott": 24
+   },
+   "min_all": 24,
+   "max_all": 24
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 31,
+    "threads1": 31,
+    "Sandybridge": 31,
+    "Prescott": 31
+   },
+   "min_all": 31,
+   "max_all": 31
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 21,
+    "threads1": 21,
+    "Sandybridge": 21,
+    "Prescott": 21
+   },
+   "min_all": 21,
+   "max_all": 21
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 24,
+    "threads1": 24,
+    "Sandybridge": 24,
+    "Prescott": 24
+   },
+   "min_all": 24,
+   "max_all": 24
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 24,
+    "threads1": 24,
+    "Sandybridge": 24,
+    "Prescott": 24
+   },
+   "min_all": 24,
+   "max_all": 24
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 24,
+    "threads1": 24,
+    "Sandybridge": 24,
+    "Prescott": 24
+   },
+   "min_all": 24,
+   "max_all": 24
+  },
+  {
+   "shape": "inclined channel",
+   "N": 8,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 194,
+    "threads1": 194,
+    "Sandybridge": 195,
+    "Prescott": 194
+   },
+   "min_all": 194,
+   "max_all": 195
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 35,
+    "threads1": 35,
+    "Sandybridge": 35,
+    "Prescott": 35
+   },
+   "min_all": 35,
+   "max_all": 35
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 35,
+    "threads1": 35,
+    "Sandybridge": 35,
+    "Prescott": 35
+   },
+   "min_all": 35,
+   "max_all": 35
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 24,
+    "threads1": 24,
+    "Sandybridge": 24,
+    "Prescott": 24
+   },
+   "min_all": 24,
+   "max_all": 24
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 35,
+    "threads1": 35,
+    "Sandybridge": 35,
+    "Prescott": 35
+   },
+   "min_all": 35,
+   "max_all": 35
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 21,
+    "threads1": 21,
+    "Sandybridge": 21,
+    "Prescott": 21
+   },
+   "min_all": 21,
+   "max_all": 21
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 34,
+    "threads1": 34,
+    "Sandybridge": 34,
+    "Prescott": 34
+   },
+   "min_all": 34,
+   "max_all": 34
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 34,
+    "threads1": 34,
+    "Sandybridge": 34,
+    "Prescott": 34
+   },
+   "min_all": 34,
+   "max_all": 34
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 24,
+    "threads1": 24,
+    "Sandybridge": 24,
+    "Prescott": 24
+   },
+   "min_all": 24,
+   "max_all": 24
+  },
+  {
+   "shape": "inclined channel",
+   "N": 16,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 190,
+    "threads1": 190,
+    "Sandybridge": 189,
+    "Prescott": 190
+   },
+   "min_all": 189,
+   "max_all": 190
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 45,
+    "threads1": 45,
+    "Sandybridge": 45,
+    "Prescott": 45
+   },
+   "min_all": 45,
+   "max_all": 45
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 45,
+    "threads1": 45,
+    "Sandybridge": 45,
+    "Prescott": 45
+   },
+   "min_all": 45,
+   "max_all": 45
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 34,
+    "threads1": 34,
+    "Sandybridge": 34,
+    "Prescott": 34
+   },
+   "min_all": 34,
+   "max_all": 34
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 36,
+    "threads1": 36,
+    "Sandybridge": 36,
+    "Prescott": 36
+   },
+   "min_all": 36,
+   "max_all": 36
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 36,
+    "threads1": 36,
+    "Sandybridge": 36,
+    "Prescott": 36
+   },
+   "min_all": 36,
+   "max_all": 36
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 25,
+    "threads1": 25,
+    "Sandybridge": 25,
+    "Prescott": 25
+   },
+   "min_all": 25,
+   "max_all": 25
+  },
+  {
+   "shape": "inclined channel",
+   "N": 24,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 203,
+    "threads1": 204,
+    "Sandybridge": 202,
+    "Prescott": 184
+   },
+   "min_all": 184,
+   "max_all": 205
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 33,
+    "threads1": 33,
+    "Sandybridge": 33,
+    "Prescott": 33
+   },
+   "min_all": 33,
+   "max_all": 33
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 33,
+    "threads1": 33,
+    "Sandybridge": 33,
+    "Prescott": 33
+   },
+   "min_all": 33,
+   "max_all": 33
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 26,
+    "threads1": 26,
+    "Sandybridge": 26,
+    "Prescott": 26
+   },
+   "min_all": 26,
+   "max_all": 26
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 34,
+    "threads1": 34,
+    "Sandybridge": 34,
+    "Prescott": 34
+   },
+   "min_all": 34,
+   "max_all": 34
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 21,
+    "threads1": 21,
+    "Sandybridge": 21,
+    "Prescott": 21
+   },
+   "min_all": 21,
+   "max_all": 21
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 28,
+    "threads1": 28,
+    "Sandybridge": 28,
+    "Prescott": 28
+   },
+   "min_all": 28,
+   "max_all": 28
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 28,
+    "threads1": 28,
+    "Sandybridge": 28,
+    "Prescott": 28
+   },
+   "min_all": 28,
+   "max_all": 28
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 26,
+    "threads1": 26,
+    "Sandybridge": 26,
+    "Prescott": 26
+   },
+   "min_all": 26,
+   "max_all": 26
+  },
+  {
+   "shape": "floating bar",
+   "N": 8,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 17,
+    "threads1": 17,
+    "Sandybridge": 17,
+    "Prescott": 17
+   },
+   "min_all": 17,
+   "max_all": 17
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 262,
+    "threads1": 263,
+    "Sandybridge": 261,
+    "Prescott": 262
+   },
+   "min_all": 261,
+   "max_all": 263
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 43,
+    "threads1": 48,
+    "Sandybridge": 48,
+    "Prescott": 43
+   },
+   "min_all": 42,
+   "max_all": 48
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 42,
+    "threads1": 48,
+    "Sandybridge": 48,
+    "Prescott": 48
+   },
+   "min_all": 42,
+   "max_all": 48
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 39,
+    "threads1": 39,
+    "Sandybridge": 39,
+    "Prescott": 39
+   },
+   "min_all": 39,
+   "max_all": 39
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 21,
+    "threads1": 21,
+    "Sandybridge": 21,
+    "Prescott": 21
+   },
+   "min_all": 21,
+   "max_all": 21
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 38,
+    "threads1": 38,
+    "Sandybridge": 38,
+    "Prescott": 38
+   },
+   "min_all": 38,
+   "max_all": 38
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 38,
+    "threads1": 38,
+    "Sandybridge": 38,
+    "Prescott": 38
+   },
+   "min_all": 38,
+   "max_all": 38
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 28,
+    "threads1": 28,
+    "Sandybridge": 28,
+    "Prescott": 28
+   },
+   "min_all": 28,
+   "max_all": 28
+  },
+  {
+   "shape": "floating bar",
+   "N": 16,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 232,
+    "threads1": 231,
+    "Sandybridge": 231,
+    "Prescott": 230
+   },
+   "min_all": 229,
+   "max_all": 232
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 56,
+    "threads1": 56,
+    "Sandybridge": 56,
+    "Prescott": 56
+   },
+   "min_all": 51,
+   "max_all": 56
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 56,
+    "threads1": 56,
+    "Sandybridge": 56,
+    "Prescott": 56
+   },
+   "min_all": 56,
+   "max_all": 56
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 38,
+    "threads1": 38,
+    "Sandybridge": 38,
+    "Prescott": 38
+   },
+   "min_all": 38,
+   "max_all": 38
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 42,
+    "threads1": 42,
+    "Sandybridge": 42,
+    "Prescott": 42
+   },
+   "min_all": 42,
+   "max_all": 42
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 42,
+    "threads1": 42,
+    "Sandybridge": 42,
+    "Prescott": 42
+   },
+   "min_all": 42,
+   "max_all": 42
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 25,
+    "threads1": 25,
+    "Sandybridge": 25,
+    "Prescott": 25
+   },
+   "min_all": 25,
+   "max_all": 25
+  },
+  {
+   "shape": "floating bar",
+   "N": 24,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 274,
+    "threads1": 275,
+    "Sandybridge": 257,
+    "Prescott": 258
+   },
+   "min_all": 257,
+   "max_all": 276
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 39,
+    "threads1": 39,
+    "Sandybridge": 39,
+    "Prescott": 39
+   },
+   "min_all": 39,
+   "max_all": 39
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 39,
+    "threads1": 39,
+    "Sandybridge": 39,
+    "Prescott": 39
+   },
+   "min_all": 39,
+   "max_all": 39
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 26,
+    "threads1": 26,
+    "Sandybridge": 26,
+    "Prescott": 26
+   },
+   "min_all": 26,
+   "max_all": 26
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 66,
+    "threads1": 66,
+    "Sandybridge": 65,
+    "Prescott": 66
+   },
+   "min_all": 65,
+   "max_all": 67
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 20,
+    "threads1": 20,
+    "Sandybridge": 20,
+    "Prescott": 20
+   },
+   "min_all": 20,
+   "max_all": 20
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 40,
+    "threads1": 40,
+    "Sandybridge": 40,
+    "Prescott": 40
+   },
+   "min_all": 40,
+   "max_all": 40
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 40,
+    "threads1": 40,
+    "Sandybridge": 40,
+    "Prescott": 40
+   },
+   "min_all": 40,
+   "max_all": 40
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 29,
+    "threads1": 29,
+    "Sandybridge": 29,
+    "Prescott": 29
+   },
+   "min_all": 29,
+   "max_all": 29
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 8,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 17,
+    "threads1": 17,
+    "Sandybridge": 17,
+    "Prescott": 17
+   },
+   "min_all": 17,
+   "max_all": 17
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 326,
+    "threads1": 325,
+    "Sandybridge": 322,
+    "Prescott": 323
+   },
+   "min_all": 320,
+   "max_all": 326
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 53,
+    "threads1": 53,
+    "Sandybridge": 53,
+    "Prescott": 53
+   },
+   "min_all": 53,
+   "max_all": 53
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 53,
+    "threads1": 53,
+    "Sandybridge": 53,
+    "Prescott": 53
+   },
+   "min_all": 53,
+   "max_all": 53
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 24,
+    "threads1": 24,
+    "Sandybridge": 24,
+    "Prescott": 24
+   },
+   "min_all": 24,
+   "max_all": 24
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 51,
+    "threads1": 51,
+    "Sandybridge": 51,
+    "Prescott": 51
+   },
+   "min_all": 51,
+   "max_all": 51
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 21,
+    "threads1": 21,
+    "Sandybridge": 21,
+    "Prescott": 21
+   },
+   "min_all": 21,
+   "max_all": 21
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 57,
+    "threads1": 57,
+    "Sandybridge": 57,
+    "Prescott": 57
+   },
+   "min_all": 57,
+   "max_all": 57
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 57,
+    "threads1": 57,
+    "Sandybridge": 57,
+    "Prescott": 57
+   },
+   "min_all": 57,
+   "max_all": 57
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 29,
+    "threads1": 29,
+    "Sandybridge": 29,
+    "Prescott": 29
+   },
+   "min_all": 29,
+   "max_all": 29
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 16,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 461,
+    "threads1": 463,
+    "Sandybridge": 442,
+    "Prescott": 442
+   },
+   "min_all": 440,
+   "max_all": 463
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 63,
+    "threads1": 63,
+    "Sandybridge": 63,
+    "Prescott": 63
+   },
+   "min_all": 63,
+   "max_all": 63
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 63,
+    "threads1": 63,
+    "Sandybridge": 63,
+    "Prescott": 63
+   },
+   "min_all": 63,
+   "max_all": 63
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1e+08",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 48,
+    "threads1": 48,
+    "Sandybridge": 48,
+    "Prescott": 48
+   },
+   "min_all": 48,
+   "max_all": 48
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1",
+   "prec": "std",
+   "iters_by_setting": {
+    "default": 22,
+    "threads1": 22,
+    "Sandybridge": 22,
+    "Prescott": 22
+   },
+   "min_all": 22,
+   "max_all": 22
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JR",
+   "iters_by_setting": {
+    "default": 69,
+    "threads1": 69,
+    "Sandybridge": 69,
+    "Prescott": 69
+   },
+   "min_all": 69,
+   "max_all": 69
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JR_salvage_cols",
+   "iters_by_setting": {
+    "default": 69,
+    "threads1": 69,
+    "Sandybridge": 69,
+    "Prescott": 69
+   },
+   "min_all": 69,
+   "max_all": 69
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1",
+   "prec": "JH",
+   "iters_by_setting": {
+    "default": 28,
+    "threads1": 28,
+    "Sandybridge": 28,
+    "Prescott": 28
+   },
+   "min_all": 28,
+   "max_all": 28
+  },
+  {
+   "shape": "5 discs r=0.08",
+   "N": 24,
+   "C": "C=1",
+   "prec": "schwarz",
+   "iters_by_setting": {
+    "default": 18,
+    "threads1": 18,
+    "Sandybridge": 18,
+    "Prescott": 18
+   },
+   "min_all": 18,
+   "max_all": 18
+  }
+ ]
+}
